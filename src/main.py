@@ -6,6 +6,7 @@ from urllib.parse import quote, unquote
 from bs4 import BeautifulSoup
 from curl_cffi import requests
 
+from blacklist import load_names
 from fetch import Fetcher
 from image_files import download_images
 from images import parse_manga_images
@@ -54,11 +55,15 @@ def main() -> None:
 
   html = fetcher.get_html(f"{BASE_URL}/wiki/List_of_Canon_Characters", CHARACTERS_HTML)
   characters = parse_characters(html)
+  excluded = load_names()
+  blacklisted = [c for c in characters if c["name"] in excluded]
+  characters = [c for c in characters if c["name"] not in excluded]
   CHARACTERS_JSON.write_text(
     json.dumps(characters, ensure_ascii=False, indent=2),
     encoding="utf-8",
   )
   print(f"{len(characters)} personajes en la lista")
+  print(f"En blacklist: {len(blacklisted)}")
 
   if args.limit is not None:
     characters = characters[: args.limit]

@@ -1,0 +1,3086 @@
+[
+  {
+    "name": "Achao",
+    "source": "https://onepiece.fandom.com/wiki/Achao"
+  },
+  {
+    "name": "Adele",
+    "source": "https://onepiece.fandom.com/wiki/Adele"
+  },
+  {
+    "name": "Aegir",
+    "source": "https://onepiece.fandom.com/wiki/Aegir"
+  },
+  {
+    "name": "Ageha Woman",
+    "source": "https://onepiece.fandom.com/wiki/Ageha_Woman"
+  },
+  {
+    "name": "Aggie 68",
+    "source": "https://onepiece.fandom.com/wiki/Aggie_68"
+  },
+  {
+    "name": "Agotogi",
+    "source": "https://onepiece.fandom.com/wiki/Agotogi"
+  },
+  {
+    "name": "Agsilly",
+    "source": "https://onepiece.fandom.com/wiki/Agsilly"
+  },
+  {
+    "name": "Agyo",
+    "source": "https://onepiece.fandom.com/wiki/Agyo"
+  },
+  {
+    "name": "Ahho Desunen IX",
+    "source": "https://onepiece.fandom.com/wiki/Ahho_Desunen_IX"
+  },
+  {
+    "name": "Ahho Zurako",
+    "source": "https://onepiece.fandom.com/wiki/Ahho_Zurako"
+  },
+  {
+    "name": "Akehende",
+    "source": "https://onepiece.fandom.com/wiki/Akehende"
+  },
+  {
+    "name": "Akudai Kanzaburo",
+    "source": "https://onepiece.fandom.com/wiki/Akudai_Kanzaburo"
+  },
+  {
+    "name": "Akumai",
+    "source": "https://onepiece.fandom.com/wiki/Akumai"
+  },
+  {
+    "name": "Ally",
+    "source": "https://onepiece.fandom.com/wiki/Ally"
+  },
+  {
+    "name": "Alvar",
+    "source": "https://onepiece.fandom.com/wiki/Alvar"
+  },
+  {
+    "name": "Amadob",
+    "source": "https://onepiece.fandom.com/wiki/Amadob"
+  },
+  {
+    "name": "An Zengaiina",
+    "source": "https://onepiece.fandom.com/wiki/An_Zengaiina"
+  },
+  {
+    "name": "Anba",
+    "source": "https://onepiece.fandom.com/wiki/Anba"
+  },
+  {
+    "name": "Anjo",
+    "source": "https://onepiece.fandom.com/wiki/Anjo"
+  },
+  {
+    "name": "Ankoro",
+    "source": "https://onepiece.fandom.com/wiki/Ankoro"
+  },
+  {
+    "name": "Antonio",
+    "source": "https://onepiece.fandom.com/wiki/Antonio"
+  },
+  {
+    "name": "Aremo Ganmi",
+    "source": "https://onepiece.fandom.com/wiki/Aremo_Ganmi"
+  },
+  {
+    "name": "Tsumegeri Guards",
+    "source": "https://onepiece.fandom.com/wiki/Tsumegeri_Guards"
+  },
+  {
+    "name": "Arthur",
+    "source": "https://onepiece.fandom.com/wiki/Arthur"
+  },
+  {
+    "name": "Aruyutayan V",
+    "source": "https://onepiece.fandom.com/wiki/Aruyutayan_V"
+  },
+  {
+    "name": "Asahija",
+    "source": "https://onepiece.fandom.com/wiki/Asahija"
+  },
+  {
+    "name": "Asashichi",
+    "source": "https://onepiece.fandom.com/wiki/Asashichi"
+  },
+  {
+    "name": "Aswa",
+    "source": "https://onepiece.fandom.com/wiki/Aswa"
+  },
+  {
+    "name": "Atagoyama",
+    "source": "https://onepiece.fandom.com/wiki/Atagoyama"
+  },
+  {
+    "name": "Axel",
+    "source": "https://onepiece.fandom.com/wiki/Axel"
+  },
+  {
+    "name": "Azuki",
+    "source": "https://onepiece.fandom.com/wiki/Azuki"
+  },
+  {
+    "name": "Baburu",
+    "source": "https://onepiece.fandom.com/wiki/Baburu"
+  },
+  {
+    "name": "Baggaley",
+    "source": "https://onepiece.fandom.com/wiki/Baggaley"
+  },
+  {
+    "name": "Bakezo",
+    "source": "https://onepiece.fandom.com/wiki/Bakezo"
+  },
+  {
+    "name": "Ban Dedessinée",
+    "source": "https://onepiece.fandom.com/wiki/Ban_Dedessin%C3%A9e"
+  },
+  {
+    "name": "Banchi",
+    "source": "https://onepiece.fandom.com/wiki/Banchi"
+  },
+  {
+    "name": "Banchina",
+    "source": "https://onepiece.fandom.com/wiki/Banchina"
+  },
+  {
+    "name": "Bankuro",
+    "source": "https://onepiece.fandom.com/wiki/Bankuro"
+  },
+  {
+    "name": "Banshee",
+    "source": "https://onepiece.fandom.com/wiki/Banshee"
+  },
+  {
+    "name": "Banzaburo",
+    "source": "https://onepiece.fandom.com/wiki/Banzaburo"
+  },
+  {
+    "name": "Gyoro, Nin, and Bao",
+    "source": "https://onepiece.fandom.com/wiki/Gyoro,_Nin,_and_Bao"
+  },
+  {
+    "name": "Barry",
+    "source": "https://onepiece.fandom.com/wiki/Barry"
+  },
+  {
+    "name": "Basilisk",
+    "source": "https://onepiece.fandom.com/wiki/Basilisk"
+  },
+  {
+    "name": "Batchee",
+    "source": "https://onepiece.fandom.com/wiki/Batchee"
+  },
+  {
+    "name": "Battaman",
+    "source": "https://onepiece.fandom.com/wiki/Battaman"
+  },
+  {
+    "name": "Baxcon",
+    "source": "https://onepiece.fandom.com/wiki/Baxcon"
+  },
+  {
+    "name": "Beak Remark",
+    "source": "https://onepiece.fandom.com/wiki/Beak_Remark"
+  },
+  {
+    "name": "Beegirl",
+    "source": "https://onepiece.fandom.com/wiki/Beegirl"
+  },
+  {
+    "name": "Beetleman",
+    "source": "https://onepiece.fandom.com/wiki/Beetleman"
+  },
+  {
+    "name": "Bekori",
+    "source": "https://onepiece.fandom.com/wiki/Bekori"
+  },
+  {
+    "name": "Bellett",
+    "source": "https://onepiece.fandom.com/wiki/Bellett"
+  },
+  {
+    "name": "Bent",
+    "source": "https://onepiece.fandom.com/wiki/Bent"
+  },
+  {
+    "name": "Billy the Yabuki",
+    "source": "https://onepiece.fandom.com/wiki/Billy_the_Yabuki"
+  },
+  {
+    "name": "Bimine",
+    "source": "https://onepiece.fandom.com/wiki/Bimine"
+  },
+  {
+    "name": "Bingo",
+    "source": "https://onepiece.fandom.com/wiki/Bingo"
+  },
+  {
+    "name": "Birdy",
+    "source": "https://onepiece.fandom.com/wiki/Birdy"
+  },
+  {
+    "name": "Bishamon",
+    "source": "https://onepiece.fandom.com/wiki/Bishamon"
+  },
+  {
+    "name": "Bishonure-Onna",
+    "source": "https://onepiece.fandom.com/wiki/Bishonure-Onna"
+  },
+  {
+    "name": "Bisley",
+    "source": "https://onepiece.fandom.com/wiki/Bisley"
+  },
+  {
+    "name": "Biyo",
+    "source": "https://onepiece.fandom.com/wiki/Biyo"
+  },
+  {
+    "name": "Bizarre",
+    "source": "https://onepiece.fandom.com/wiki/Bizarre"
+  },
+  {
+    "name": "Bjorn (Pirate)",
+    "source": "https://onepiece.fandom.com/wiki/Bjorn_(Pirate)"
+  },
+  {
+    "name": "Bjorn",
+    "source": "https://onepiece.fandom.com/wiki/Bjorn"
+  },
+  {
+    "name": "Blade",
+    "source": "https://onepiece.fandom.com/wiki/Blade"
+  },
+  {
+    "name": "Blakey",
+    "source": "https://onepiece.fandom.com/wiki/Blakey"
+  },
+  {
+    "name": "Blondie",
+    "source": "https://onepiece.fandom.com/wiki/Blondie"
+  },
+  {
+    "name": "Blue Fan",
+    "source": "https://onepiece.fandom.com/wiki/Blue_Fan"
+  },
+  {
+    "name": "Blumarine",
+    "source": "https://onepiece.fandom.com/wiki/Blumarine"
+  },
+  {
+    "name": "Bobomba",
+    "source": "https://onepiece.fandom.com/wiki/Bobomba"
+  },
+  {
+    "name": "Bomba (Marine)",
+    "source": "https://onepiece.fandom.com/wiki/Bomba_(Marine)"
+  },
+  {
+    "name": "Bongo",
+    "source": "https://onepiece.fandom.com/wiki/Bongo"
+  },
+  {
+    "name": "Boogie",
+    "source": "https://onepiece.fandom.com/wiki/Boogie"
+  },
+  {
+    "name": "Bourbon Jr.",
+    "source": "https://onepiece.fandom.com/wiki/Bourbon_Jr."
+  },
+  {
+    "name": "Brew",
+    "source": "https://onepiece.fandom.com/wiki/Brew"
+  },
+  {
+    "name": "Brocca",
+    "source": "https://onepiece.fandom.com/wiki/Brocca"
+  },
+  {
+    "name": "Brontosaurus",
+    "source": "https://onepiece.fandom.com/wiki/Brontosaurus"
+  },
+  {
+    "name": "Bubblegum",
+    "source": "https://onepiece.fandom.com/wiki/Bubblegum"
+  },
+  {
+    "name": "Buche",
+    "source": "https://onepiece.fandom.com/wiki/Buche"
+  },
+  {
+    "name": "Buhichuck",
+    "source": "https://onepiece.fandom.com/wiki/Buhichuck"
+  },
+  {
+    "name": "Bulldog",
+    "source": "https://onepiece.fandom.com/wiki/Bulldog"
+  },
+  {
+    "name": "Bunbuku",
+    "source": "https://onepiece.fandom.com/wiki/Bunbuku"
+  },
+  {
+    "name": "Bungo",
+    "source": "https://onepiece.fandom.com/wiki/Bungo"
+  },
+  {
+    "name": "Bunny Joe",
+    "source": "https://onepiece.fandom.com/wiki/Bunny_Joe"
+  },
+  {
+    "name": "Bushon",
+    "source": "https://onepiece.fandom.com/wiki/Bushon"
+  },
+  {
+    "name": "Busshiri",
+    "source": "https://onepiece.fandom.com/wiki/Busshiri"
+  },
+  {
+    "name": "Byron",
+    "source": "https://onepiece.fandom.com/wiki/Byron"
+  },
+  {
+    "name": "Caimanlady",
+    "source": "https://onepiece.fandom.com/wiki/Caimanlady"
+  },
+  {
+    "name": "Camel",
+    "source": "https://onepiece.fandom.com/wiki/Camel"
+  },
+  {
+    "name": "Cancer",
+    "source": "https://onepiece.fandom.com/wiki/Cancer"
+  },
+  {
+    "name": "Candre",
+    "source": "https://onepiece.fandom.com/wiki/Candre"
+  },
+  {
+    "name": "Cands",
+    "source": "https://onepiece.fandom.com/wiki/Cands"
+  },
+  {
+    "name": "Capote",
+    "source": "https://onepiece.fandom.com/wiki/Capote"
+  },
+  {
+    "name": "Catacombo",
+    "source": "https://onepiece.fandom.com/wiki/Catacombo"
+  },
+  {
+    "name": "Caucasusman",
+    "source": "https://onepiece.fandom.com/wiki/Caucasusman"
+  },
+  {
+    "name": "CB Gallant",
+    "source": "https://onepiece.fandom.com/wiki/CB_Gallant"
+  },
+  {
+    "name": "Cerberus (Sword)",
+    "source": "https://onepiece.fandom.com/wiki/Cerberus_(Sword)"
+  },
+  {
+    "name": "Cezar",
+    "source": "https://onepiece.fandom.com/wiki/Cezar"
+  },
+  {
+    "name": "Chao",
+    "source": "https://onepiece.fandom.com/wiki/Chao"
+  },
+  {
+    "name": "Chap",
+    "source": "https://onepiece.fandom.com/wiki/Chap"
+  },
+  {
+    "name": "Chappe",
+    "source": "https://onepiece.fandom.com/wiki/Chappe"
+  },
+  {
+    "name": "Charlotte Akimeg",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Akimeg"
+  },
+  {
+    "name": "Charlotte Allmeg",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Allmeg"
+  },
+  {
+    "name": "Charlotte Anana",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Anana"
+  },
+  {
+    "name": "Charlotte Angel",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Angel"
+  },
+  {
+    "name": "Charlotte Anglais",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Anglais"
+  },
+  {
+    "name": "Charlotte Basans",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Basans"
+  },
+  {
+    "name": "Charlotte Basskarte",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Basskarte"
+  },
+  {
+    "name": "Charlotte Broyé",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Broy%C3%A9"
+  },
+  {
+    "name": "Charlotte Cabaletta",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Cabaletta"
+  },
+  {
+    "name": "Charlotte Cadenza",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Cadenza"
+  },
+  {
+    "name": "Charlotte Chiboust",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Chiboust"
+  },
+  {
+    "name": "Charlotte Compo",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Compo"
+  },
+  {
+    "name": "Charlotte Cornstarch",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Cornstarch"
+  },
+  {
+    "name": "Charlotte Custard",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Custard"
+  },
+  {
+    "name": "Charlotte Dacquoise",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Dacquoise"
+  },
+  {
+    "name": "Charlotte De-Chat",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_De-Chat"
+  },
+  {
+    "name": "Charlotte Dolce and Dragée",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Dolce_and_Drag%C3%A9e"
+  },
+  {
+    "name": "Charlotte Dosmarche",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Dosmarche"
+  },
+  {
+    "name": "Charlotte Effilée",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Effil%C3%A9e"
+  },
+  {
+    "name": "Charlotte Fuyumeg",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Fuyumeg"
+  },
+  {
+    "name": "Charlotte Gala",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Gala"
+  },
+  {
+    "name": "Charlotte Hachée",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Hach%C3%A9e"
+  },
+  {
+    "name": "Charlotte Harumeg",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Harumeg"
+  },
+  {
+    "name": "Charlotte High-Fat",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_High-Fat"
+  },
+  {
+    "name": "Charlotte Kanten",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Kanten"
+  },
+  {
+    "name": "Charlotte Kato",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Kato"
+  },
+  {
+    "name": "Charlotte Laurin",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Laurin"
+  },
+  {
+    "name": "Charlotte Maple",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Maple"
+  },
+  {
+    "name": "Charlotte Marble",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Marble"
+  },
+  {
+    "name": "Charlotte Marnier",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Marnier"
+  },
+  {
+    "name": "Charlotte Mash",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Mash"
+  },
+  {
+    "name": "Charlotte Melise",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Melise"
+  },
+  {
+    "name": "Charlotte Mobile",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Mobile"
+  },
+  {
+    "name": "Charlotte Mondée",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Mond%C3%A9e"
+  },
+  {
+    "name": "Charlotte Montb",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Montb"
+  },
+  {
+    "name": "Charlotte Mozart",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Mozart"
+  },
+  {
+    "name": "Charlotte Myukuru",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Myukuru"
+  },
+  {
+    "name": "Charlotte Decuplets",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Decuplets"
+  },
+  {
+    "name": "Charlotte Newshi",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Newshi"
+  },
+  {
+    "name": "Charlotte Noisette",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Noisette"
+  },
+  {
+    "name": "Charlotte Normande",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Normande"
+  },
+  {
+    "name": "Charlotte Nougat",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Nougat"
+  },
+  {
+    "name": "Charlotte Nusstorte",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Nusstorte"
+  },
+  {
+    "name": "Charlotte Nutmeg",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Nutmeg"
+  },
+  {
+    "name": "Charlotte Panna",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Panna"
+  },
+  {
+    "name": "Charlotte Poire",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Poire"
+  },
+  {
+    "name": "Charlotte Prim",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Prim"
+  },
+  {
+    "name": "Charlotte Saint-Marc",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Saint-Marc"
+  },
+  {
+    "name": "Charlotte Tablet",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Tablet"
+  },
+  {
+    "name": "Charlotte Wafers",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Wafers"
+  },
+  {
+    "name": "Charlotte Wiro",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Wiro"
+  },
+  {
+    "name": "Charlotte Yuen",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Yuen"
+  },
+  {
+    "name": "Charlotte Zuccotto",
+    "source": "https://onepiece.fandom.com/wiki/Charlotte_Zuccotto"
+  },
+  {
+    "name": "Chesskippa",
+    "source": "https://onepiece.fandom.com/wiki/Chesskippa"
+  },
+  {
+    "name": "Chessmarimo",
+    "source": "https://onepiece.fandom.com/wiki/Chessmarimo"
+  },
+  {
+    "name": "Chichilisia",
+    "source": "https://onepiece.fandom.com/wiki/Chichilisia"
+  },
+  {
+    "name": "Chicken",
+    "source": "https://onepiece.fandom.com/wiki/Chicken"
+  },
+  {
+    "name": "Chicory",
+    "source": "https://onepiece.fandom.com/wiki/Chicory"
+  },
+  {
+    "name": "Chief (Tequila Wolf)",
+    "source": "https://onepiece.fandom.com/wiki/Chief_(Tequila_Wolf)"
+  },
+  {
+    "name": "Chihaya",
+    "source": "https://onepiece.fandom.com/wiki/Chihaya"
+  },
+  {
+    "name": "Chiya",
+    "source": "https://onepiece.fandom.com/wiki/Chiya"
+  },
+  {
+    "name": "Chochinman",
+    "source": "https://onepiece.fandom.com/wiki/Chochinman"
+  },
+  {
+    "name": "Chocho",
+    "source": "https://onepiece.fandom.com/wiki/Chocho"
+  },
+  {
+    "name": "Choco Police",
+    "source": "https://onepiece.fandom.com/wiki/Choco_Police"
+  },
+  {
+    "name": "Choi",
+    "source": "https://onepiece.fandom.com/wiki/Choi"
+  },
+  {
+    "name": "Chokyumei-no Chosuke",
+    "source": "https://onepiece.fandom.com/wiki/Chokyumei-no_Chosuke"
+  },
+  {
+    "name": "Chome",
+    "source": "https://onepiece.fandom.com/wiki/Chome"
+  },
+  {
+    "name": "Chuchun",
+    "source": "https://onepiece.fandom.com/wiki/Chuchun"
+  },
+  {
+    "name": "Chuji",
+    "source": "https://onepiece.fandom.com/wiki/Chuji"
+  },
+  {
+    "name": "Clara",
+    "source": "https://onepiece.fandom.com/wiki/Clara"
+  },
+  {
+    "name": "Clione",
+    "source": "https://onepiece.fandom.com/wiki/Clione"
+  },
+  {
+    "name": "Cocox",
+    "source": "https://onepiece.fandom.com/wiki/Cocox"
+  },
+  {
+    "name": "Colscon",
+    "source": "https://onepiece.fandom.com/wiki/Colscon"
+  },
+  {
+    "name": "Columbus",
+    "source": "https://onepiece.fandom.com/wiki/Columbus"
+  },
+  {
+    "name": "Compo",
+    "source": "https://onepiece.fandom.com/wiki/Compo"
+  },
+  {
+    "name": "Cornelia",
+    "source": "https://onepiece.fandom.com/wiki/Cornelia"
+  },
+  {
+    "name": "Cosmo",
+    "source": "https://onepiece.fandom.com/wiki/Cosmo"
+  },
+  {
+    "name": "Cosmos",
+    "source": "https://onepiece.fandom.com/wiki/Cosmos"
+  },
+  {
+    "name": "Couran",
+    "source": "https://onepiece.fandom.com/wiki/Couran"
+  },
+  {
+    "name": "Cowboy",
+    "source": "https://onepiece.fandom.com/wiki/Cowboy"
+  },
+  {
+    "name": "Cyrano",
+    "source": "https://onepiece.fandom.com/wiki/Cyrano"
+  },
+  {
+    "name": "D.R.",
+    "source": "https://onepiece.fandom.com/wiki/D.R."
+  },
+  {
+    "name": "Dachoman",
+    "source": "https://onepiece.fandom.com/wiki/Dachoman"
+  },
+  {
+    "name": "Daddy Dee",
+    "source": "https://onepiece.fandom.com/wiki/Daddy_Dee"
+  },
+  {
+    "name": "Dago",
+    "source": "https://onepiece.fandom.com/wiki/Dago"
+  },
+  {
+    "name": "Daidalos",
+    "source": "https://onepiece.fandom.com/wiki/Daidalos"
+  },
+  {
+    "name": "Daifugo",
+    "source": "https://onepiece.fandom.com/wiki/Daifugo"
+  },
+  {
+    "name": "Daigin",
+    "source": "https://onepiece.fandom.com/wiki/Daigin"
+  },
+  {
+    "name": "Daikoku",
+    "source": "https://onepiece.fandom.com/wiki/Daikoku"
+  },
+  {
+    "name": "Daikon",
+    "source": "https://onepiece.fandom.com/wiki/Daikon"
+  },
+  {
+    "name": "Damask",
+    "source": "https://onepiece.fandom.com/wiki/Damask"
+  },
+  {
+    "name": "Dashiteyaro",
+    "source": "https://onepiece.fandom.com/wiki/Dashiteyaro"
+  },
+  {
+    "name": "Deigoro",
+    "source": "https://onepiece.fandom.com/wiki/Deigoro"
+  },
+  {
+    "name": "Delacuaji",
+    "source": "https://onepiece.fandom.com/wiki/Delacuaji"
+  },
+  {
+    "name": "Demoni Aiyo",
+    "source": "https://onepiece.fandom.com/wiki/Demoni_Aiyo"
+  },
+  {
+    "name": "Devil Dias",
+    "source": "https://onepiece.fandom.com/wiki/Devil_Dias"
+  },
+  {
+    "name": "Didit",
+    "source": "https://onepiece.fandom.com/wiki/Didit"
+  },
+  {
+    "name": "Dirt Boss",
+    "source": "https://onepiece.fandom.com/wiki/Dirt_Boss"
+  },
+  {
+    "name": "Disc J",
+    "source": "https://onepiece.fandom.com/wiki/Disc_J"
+  },
+  {
+    "name": "Dive",
+    "source": "https://onepiece.fandom.com/wiki/Dive"
+  },
+  {
+    "name": "Dobby Ibadonbo",
+    "source": "https://onepiece.fandom.com/wiki/Dobby_Ibadonbo"
+  },
+  {
+    "name": "Dobon",
+    "source": "https://onepiece.fandom.com/wiki/Dobon"
+  },
+  {
+    "name": "Dogya",
+    "source": "https://onepiece.fandom.com/wiki/Dogya"
+  },
+  {
+    "name": "Doha Ittanka II",
+    "source": "https://onepiece.fandom.com/wiki/Doha_Ittanka_II"
+  },
+  {
+    "name": "Domo-kun and Nnke-kun",
+    "source": "https://onepiece.fandom.com/wiki/Domo-kun_and_Nnke-kun"
+  },
+  {
+    "name": "Donannoyo",
+    "source": "https://onepiece.fandom.com/wiki/Donannoyo"
+  },
+  {
+    "name": "Donovan",
+    "source": "https://onepiece.fandom.com/wiki/Donovan"
+  },
+  {
+    "name": "Donquino",
+    "source": "https://onepiece.fandom.com/wiki/Donquino"
+  },
+  {
+    "name": "Doran",
+    "source": "https://onepiece.fandom.com/wiki/Doran"
+  },
+  {
+    "name": "Dotaku",
+    "source": "https://onepiece.fandom.com/wiki/Dotaku"
+  },
+  {
+    "name": "Doubt Brothers",
+    "source": "https://onepiece.fandom.com/wiki/Doubt_Brothers"
+  },
+  {
+    "name": "Dragon Number Thirteen",
+    "source": "https://onepiece.fandom.com/wiki/Dragon_Number_Thirteen"
+  },
+  {
+    "name": "Dragon Number Twenty-One",
+    "source": "https://onepiece.fandom.com/wiki/Dragon_Number_Twenty-One"
+  },
+  {
+    "name": "Ducky Bree",
+    "source": "https://onepiece.fandom.com/wiki/Ducky_Bree"
+  },
+  {
+    "name": "Eddy",
+    "source": "https://onepiece.fandom.com/wiki/Eddy"
+  },
+  {
+    "name": "Egana",
+    "source": "https://onepiece.fandom.com/wiki/Egana"
+  },
+  {
+    "name": "Eggplant Soldier",
+    "source": "https://onepiece.fandom.com/wiki/Eggplant_Soldier"
+  },
+  {
+    "name": "Eikon",
+    "source": "https://onepiece.fandom.com/wiki/Eikon"
+  },
+  {
+    "name": "Elmy",
+    "source": "https://onepiece.fandom.com/wiki/Elmy"
+  },
+  {
+    "name": "Emil",
+    "source": "https://onepiece.fandom.com/wiki/Emil"
+  },
+  {
+    "name": "Emma",
+    "source": "https://onepiece.fandom.com/wiki/Emma"
+  },
+  {
+    "name": "Enishida",
+    "source": "https://onepiece.fandom.com/wiki/Enishida"
+  },
+  {
+    "name": "Epoida",
+    "source": "https://onepiece.fandom.com/wiki/Epoida"
+  },
+  {
+    "name": "Époni",
+    "source": "https://onepiece.fandom.com/wiki/%C3%89poni"
+  },
+  {
+    "name": "Erik",
+    "source": "https://onepiece.fandom.com/wiki/Erik"
+  },
+  {
+    "name": "Erik (Giant)",
+    "source": "https://onepiece.fandom.com/wiki/Erik_(Giant)"
+  },
+  {
+    "name": "Erio",
+    "source": "https://onepiece.fandom.com/wiki/Erio"
+  },
+  {
+    "name": "Esta",
+    "source": "https://onepiece.fandom.com/wiki/Esta"
+  },
+  {
+    "name": "Ettara Chaunkai",
+    "source": "https://onepiece.fandom.com/wiki/Ettara_Chaunkai"
+  },
+  {
+    "name": "Farafra",
+    "source": "https://onepiece.fandom.com/wiki/Farafra"
+  },
+  {
+    "name": "Fen Bock",
+    "source": "https://onepiece.fandom.com/wiki/Fen_Bock"
+  },
+  {
+    "name": "Fillonce",
+    "source": "https://onepiece.fandom.com/wiki/Fillonce"
+  },
+  {
+    "name": "Finamore",
+    "source": "https://onepiece.fandom.com/wiki/Finamore"
+  },
+  {
+    "name": "Flapper",
+    "source": "https://onepiece.fandom.com/wiki/Flapper"
+  },
+  {
+    "name": "Flare",
+    "source": "https://onepiece.fandom.com/wiki/Flare"
+  },
+  {
+    "name": "Footbianco",
+    "source": "https://onepiece.fandom.com/wiki/Footbianco"
+  },
+  {
+    "name": "Forest Boss",
+    "source": "https://onepiece.fandom.com/wiki/Forest_Boss"
+  },
+  {
+    "name": "Forliewbs",
+    "source": "https://onepiece.fandom.com/wiki/Forliewbs"
+  },
+  {
+    "name": "Fourtricks",
+    "source": "https://onepiece.fandom.com/wiki/Fourtricks"
+  },
+  {
+    "name": "Francois",
+    "source": "https://onepiece.fandom.com/wiki/Francois"
+  },
+  {
+    "name": "Fugetsu Omusubi",
+    "source": "https://onepiece.fandom.com/wiki/Fugetsu_Omusubi"
+  },
+  {
+    "name": "Fujin",
+    "source": "https://onepiece.fandom.com/wiki/Fujin"
+  },
+  {
+    "name": "Fukumi",
+    "source": "https://onepiece.fandom.com/wiki/Fukumi"
+  },
+  {
+    "name": "Furika",
+    "source": "https://onepiece.fandom.com/wiki/Furika"
+  },
+  {
+    "name": "Fuza",
+    "source": "https://onepiece.fandom.com/wiki/Fuza"
+  },
+  {
+    "name": "Gal",
+    "source": "https://onepiece.fandom.com/wiki/Gal"
+  },
+  {
+    "name": "Galaxy",
+    "source": "https://onepiece.fandom.com/wiki/Galaxy"
+  },
+  {
+    "name": "Gally",
+    "source": "https://onepiece.fandom.com/wiki/Gally"
+  },
+  {
+    "name": "Gama Pyonnosuke",
+    "source": "https://onepiece.fandom.com/wiki/Gama_Pyonnosuke"
+  },
+  {
+    "name": "Gangaru",
+    "source": "https://onepiece.fandom.com/wiki/Gangaru"
+  },
+  {
+    "name": "Ganryu",
+    "source": "https://onepiece.fandom.com/wiki/Ganryu"
+  },
+  {
+    "name": "Ganryu (Roger Pirates)",
+    "source": "https://onepiece.fandom.com/wiki/Ganryu_(Roger_Pirates)"
+  },
+  {
+    "name": "Gantonio",
+    "source": "https://onepiece.fandom.com/wiki/Gantonio"
+  },
+  {
+    "name": "Garudan",
+    "source": "https://onepiece.fandom.com/wiki/Garudan"
+  },
+  {
+    "name": "Gatherine",
+    "source": "https://onepiece.fandom.com/wiki/Gatherine"
+  },
+  {
+    "name": "Gattenshochinosukeo",
+    "source": "https://onepiece.fandom.com/wiki/Gattenshochinosukeo"
+  },
+  {
+    "name": "Genrin",
+    "source": "https://onepiece.fandom.com/wiki/Genrin"
+  },
+  {
+    "name": "George Mach",
+    "source": "https://onepiece.fandom.com/wiki/George_Mach"
+  },
+  {
+    "name": "Gig",
+    "source": "https://onepiece.fandom.com/wiki/Gig"
+  },
+  {
+    "name": "Gina",
+    "source": "https://onepiece.fandom.com/wiki/Gina"
+  },
+  {
+    "name": "Ginko",
+    "source": "https://onepiece.fandom.com/wiki/Ginko"
+  },
+  {
+    "name": "Ginnosuke",
+    "source": "https://onepiece.fandom.com/wiki/Ginnosuke"
+  },
+  {
+    "name": "Giro Chintaro",
+    "source": "https://onepiece.fandom.com/wiki/Giro_Chintaro"
+  },
+  {
+    "name": "Gion",
+    "source": "https://onepiece.fandom.com/wiki/Gion"
+  },
+  {
+    "name": "Glove",
+    "source": "https://onepiece.fandom.com/wiki/Glove"
+  },
+  {
+    "name": "Glutbunny",
+    "source": "https://onepiece.fandom.com/wiki/Glutbunny"
+  },
+  {
+    "name": "Gode",
+    "source": "https://onepiece.fandom.com/wiki/Gode"
+  },
+  {
+    "name": "Goldfish Princess",
+    "source": "https://onepiece.fandom.com/wiki/Goldfish_Princess"
+  },
+  {
+    "name": "Goo",
+    "source": "https://onepiece.fandom.com/wiki/Goo"
+  },
+  {
+    "name": "Googly-Eyed",
+    "source": "https://onepiece.fandom.com/wiki/Googly-Eyed"
+  },
+  {
+    "name": "Gorishiro",
+    "source": "https://onepiece.fandom.com/wiki/Gorishiro"
+  },
+  {
+    "name": "Goro",
+    "source": "https://onepiece.fandom.com/wiki/Goro"
+  },
+  {
+    "name": "Gorobe",
+    "source": "https://onepiece.fandom.com/wiki/Gorobe"
+  },
+  {
+    "name": "Grabar",
+    "source": "https://onepiece.fandom.com/wiki/Grabar"
+  },
+  {
+    "name": "Gram",
+    "source": "https://onepiece.fandom.com/wiki/Gram"
+  },
+  {
+    "name": "Great Michael",
+    "source": "https://onepiece.fandom.com/wiki/Great_Michael"
+  },
+  {
+    "name": "Guillotine",
+    "source": "https://onepiece.fandom.com/wiki/Guillotine"
+  },
+  {
+    "name": "Gurutaro",
+    "source": "https://onepiece.fandom.com/wiki/Gurutaro"
+  },
+  {
+    "name": "Gustav",
+    "source": "https://onepiece.fandom.com/wiki/Gustav"
+  },
+  {
+    "name": "Gyaro",
+    "source": "https://onepiece.fandom.com/wiki/Gyaro"
+  },
+  {
+    "name": "Gyoru",
+    "source": "https://onepiece.fandom.com/wiki/Gyoru"
+  },
+  {
+    "name": "Hack (Archaeologist)",
+    "source": "https://onepiece.fandom.com/wiki/Hack_(Archaeologist)"
+  },
+  {
+    "name": "Hakowan",
+    "source": "https://onepiece.fandom.com/wiki/Hakowan"
+  },
+  {
+    "name": "Hakugan",
+    "source": "https://onepiece.fandom.com/wiki/Hakugan"
+  },
+  {
+    "name": "Han",
+    "source": "https://onepiece.fandom.com/wiki/Han"
+  },
+  {
+    "name": "Hana",
+    "source": "https://onepiece.fandom.com/wiki/Hana"
+  },
+  {
+    "name": "Hangan",
+    "source": "https://onepiece.fandom.com/wiki/Hangan"
+  },
+  {
+    "name": "Hanger",
+    "source": "https://onepiece.fandom.com/wiki/Hanger"
+  },
+  {
+    "name": "Hanji",
+    "source": "https://onepiece.fandom.com/wiki/Hanji"
+  },
+  {
+    "name": "Hanji (Prisoner)",
+    "source": "https://onepiece.fandom.com/wiki/Hanji_(Prisoner)"
+  },
+  {
+    "name": "Happa Yamao",
+    "source": "https://onepiece.fandom.com/wiki/Happa_Yamao"
+  },
+  {
+    "name": "Happygun",
+    "source": "https://onepiece.fandom.com/wiki/Happygun"
+  },
+  {
+    "name": "Hara",
+    "source": "https://onepiece.fandom.com/wiki/Hara"
+  },
+  {
+    "name": "Hareji",
+    "source": "https://onepiece.fandom.com/wiki/Hareji"
+  },
+  {
+    "name": "Haritsu Kendiyo",
+    "source": "https://onepiece.fandom.com/wiki/Haritsu_Kendiyo"
+  },
+  {
+    "name": "Hasami",
+    "source": "https://onepiece.fandom.com/wiki/Hasami"
+  },
+  {
+    "name": "Hawkman",
+    "source": "https://onepiece.fandom.com/wiki/Hawkman"
+  },
+  {
+    "name": "Headband Catfish Village Elder",
+    "source": "https://onepiece.fandom.com/wiki/Headband_Catfish_Village_Elder"
+  },
+  {
+    "name": "Heppoko",
+    "source": "https://onepiece.fandom.com/wiki/Heppoko"
+  },
+  {
+    "name": "Hera (Gladiator)",
+    "source": "https://onepiece.fandom.com/wiki/Hera_(Gladiator)"
+  },
+  {
+    "name": "Herb",
+    "source": "https://onepiece.fandom.com/wiki/Herb"
+  },
+  {
+    "name": "Hewitt",
+    "source": "https://onepiece.fandom.com/wiki/Hewitt"
+  },
+  {
+    "name": "Hidayu",
+    "source": "https://onepiece.fandom.com/wiki/Hidayu"
+  },
+  {
+    "name": "Hikkomitsukumai",
+    "source": "https://onepiece.fandom.com/wiki/Hikkomitsukumai"
+  },
+  {
+    "name": "Hikoichi",
+    "source": "https://onepiece.fandom.com/wiki/Hikoichi"
+  },
+  {
+    "name": "Hilmungardr",
+    "source": "https://onepiece.fandom.com/wiki/Hilmungardr"
+  },
+  {
+    "name": "Himuro",
+    "source": "https://onepiece.fandom.com/wiki/Himuro"
+  },
+  {
+    "name": "Hip",
+    "source": "https://onepiece.fandom.com/wiki/Hip"
+  },
+  {
+    "name": "Hippan Natte",
+    "source": "https://onepiece.fandom.com/wiki/Hippan_Natte"
+  },
+  {
+    "name": "Hippie",
+    "source": "https://onepiece.fandom.com/wiki/Hippie"
+  },
+  {
+    "name": "Hippo Gentleman",
+    "source": "https://onepiece.fandom.com/wiki/Hippo_Gentleman"
+  },
+  {
+    "name": "Hiramera",
+    "source": "https://onepiece.fandom.com/wiki/Hiramera"
+  },
+  {
+    "name": "Hiro Gomon",
+    "source": "https://onepiece.fandom.com/wiki/Hiro_Gomon"
+  },
+  {
+    "name": "Hiroshi",
+    "source": "https://onepiece.fandom.com/wiki/Hiroshi"
+  },
+  {
+    "name": "Hitsugisukan",
+    "source": "https://onepiece.fandom.com/wiki/Hitsugisukan"
+  },
+  {
+    "name": "Ho",
+    "source": "https://onepiece.fandom.com/wiki/Ho"
+  },
+  {
+    "name": "Hocha",
+    "source": "https://onepiece.fandom.com/wiki/Hocha"
+  },
+  {
+    "name": "Hocker",
+    "source": "https://onepiece.fandom.com/wiki/Hocker"
+  },
+  {
+    "name": "Hogan",
+    "source": "https://onepiece.fandom.com/wiki/Hogan"
+  },
+  {
+    "name": "Michael and Hoichael",
+    "source": "https://onepiece.fandom.com/wiki/Michael_and_Hoichael"
+  },
+  {
+    "name": "Hoisassa",
+    "source": "https://onepiece.fandom.com/wiki/Hoisassa"
+  },
+  {
+    "name": "Home",
+    "source": "https://onepiece.fandom.com/wiki/Home"
+  },
+  {
+    "name": "Honner",
+    "source": "https://onepiece.fandom.com/wiki/Honner"
+  },
+  {
+    "name": "Hop",
+    "source": "https://onepiece.fandom.com/wiki/Hop"
+  },
+  {
+    "name": "Horseman",
+    "source": "https://onepiece.fandom.com/wiki/Horseman"
+  },
+  {
+    "name": "Hotori and Kotori",
+    "source": "https://onepiece.fandom.com/wiki/Hotori_and_Kotori"
+  },
+  {
+    "name": "Hototogisu",
+    "source": "https://onepiece.fandom.com/wiki/Hototogisu"
+  },
+  {
+    "name": "Hound",
+    "source": "https://onepiece.fandom.com/wiki/Hound"
+  },
+  {
+    "name": "House",
+    "source": "https://onepiece.fandom.com/wiki/House"
+  },
+  {
+    "name": "Hublot",
+    "source": "https://onepiece.fandom.com/wiki/Hublot"
+  },
+  {
+    "name": "Humphrey",
+    "source": "https://onepiece.fandom.com/wiki/Humphrey"
+  },
+  {
+    "name": "Hustle",
+    "source": "https://onepiece.fandom.com/wiki/Hustle"
+  },
+  {
+    "name": "Hyoutauros",
+    "source": "https://onepiece.fandom.com/wiki/Hyoutauros"
+  },
+  {
+    "name": "Ibiributsu",
+    "source": "https://onepiece.fandom.com/wiki/Ibiributsu"
+  },
+  {
+    "name": "Ibusu",
+    "source": "https://onepiece.fandom.com/wiki/Ibusu"
+  },
+  {
+    "name": "Medaka Mermaid Quintuplets",
+    "source": "https://onepiece.fandom.com/wiki/Medaka_Mermaid_Quintuplets"
+  },
+  {
+    "name": "Ideaman",
+    "source": "https://onepiece.fandom.com/wiki/Ideaman"
+  },
+  {
+    "name": "Ikkaku",
+    "source": "https://onepiece.fandom.com/wiki/Ikkaku"
+  },
+  {
+    "name": "Ikkaku (Wano)",
+    "source": "https://onepiece.fandom.com/wiki/Ikkaku_(Wano)"
+  },
+  {
+    "name": "Inhel",
+    "source": "https://onepiece.fandom.com/wiki/Inhel"
+  },
+  {
+    "name": "Inoichibannosuke",
+    "source": "https://onepiece.fandom.com/wiki/Inoichibannosuke"
+  },
+  {
+    "name": "Inukai",
+    "source": "https://onepiece.fandom.com/wiki/Inukai"
+  },
+  {
+    "name": "Ipponmatsu",
+    "source": "https://onepiece.fandom.com/wiki/Ipponmatsu"
+  },
+  {
+    "name": "Ipponume",
+    "source": "https://onepiece.fandom.com/wiki/Ipponume"
+  },
+  {
+    "name": "Isa",
+    "source": "https://onepiece.fandom.com/wiki/Isa"
+  },
+  {
+    "name": "Iscat",
+    "source": "https://onepiece.fandom.com/wiki/Iscat"
+  },
+  {
+    "name": "Ishigo Shitemanna",
+    "source": "https://onepiece.fandom.com/wiki/Ishigo_Shitemanna"
+  },
+  {
+    "name": "Ishilly",
+    "source": "https://onepiece.fandom.com/wiki/Ishilly"
+  },
+  {
+    "name": "Islewan",
+    "source": "https://onepiece.fandom.com/wiki/Islewan"
+  },
+  {
+    "name": "Itomimizu",
+    "source": "https://onepiece.fandom.com/wiki/Itomimizu"
+  },
+  {
+    "name": "Ivan X",
+    "source": "https://onepiece.fandom.com/wiki/Ivan_X"
+  },
+  {
+    "name": "Iwatobi",
+    "source": "https://onepiece.fandom.com/wiki/Iwatobi"
+  },
+  {
+    "name": "Iyan'eno Chinode",
+    "source": "https://onepiece.fandom.com/wiki/Iyan%27eno_Chinode"
+  },
+  {
+    "name": "Jabari",
+    "source": "https://onepiece.fandom.com/wiki/Jabari"
+  },
+  {
+    "name": "Jacksonbanner",
+    "source": "https://onepiece.fandom.com/wiki/Jacksonbanner"
+  },
+  {
+    "name": "Jaguar",
+    "source": "https://onepiece.fandom.com/wiki/Jaguar"
+  },
+  {
+    "name": "Jalmack",
+    "source": "https://onepiece.fandom.com/wiki/Jalmack"
+  },
+  {
+    "name": "Jean Goen",
+    "source": "https://onepiece.fandom.com/wiki/Jean_Goen"
+  },
+  {
+    "name": "Jean Noueilles",
+    "source": "https://onepiece.fandom.com/wiki/Jean_Noueilles"
+  },
+  {
+    "name": "Jeep",
+    "source": "https://onepiece.fandom.com/wiki/Jeep"
+  },
+  {
+    "name": "Jericho",
+    "source": "https://onepiece.fandom.com/wiki/Jericho"
+  },
+  {
+    "name": "Jero",
+    "source": "https://onepiece.fandom.com/wiki/Jero"
+  },
+  {
+    "name": "Jibuemon",
+    "source": "https://onepiece.fandom.com/wiki/Jibuemon"
+  },
+  {
+    "name": "Jigoku Benten",
+    "source": "https://onepiece.fandom.com/wiki/Jigoku_Benten"
+  },
+  {
+    "name": "Jigokukamabuta Megatenpanchiro",
+    "source": "https://onepiece.fandom.com/wiki/Jigokukamabuta_Megatenpanchiro"
+  },
+  {
+    "name": "Jigra",
+    "source": "https://onepiece.fandom.com/wiki/Jigra"
+  },
+  {
+    "name": "Jobo",
+    "source": "https://onepiece.fandom.com/wiki/Jobo"
+  },
+  {
+    "name": "Johanna",
+    "source": "https://onepiece.fandom.com/wiki/Johanna"
+  },
+  {
+    "name": "Jorge",
+    "source": "https://onepiece.fandom.com/wiki/Jorge"
+  },
+  {
+    "name": "Joshu",
+    "source": "https://onepiece.fandom.com/wiki/Joshu"
+  },
+  {
+    "name": "Judy",
+    "source": "https://onepiece.fandom.com/wiki/Judy"
+  },
+  {
+    "name": "Jugemu Jugemuko",
+    "source": "https://onepiece.fandom.com/wiki/Jugemu_Jugemuko"
+  },
+  {
+    "name": "Jujiro",
+    "source": "https://onepiece.fandom.com/wiki/Jujiro"
+  },
+  {
+    "name": "Julius",
+    "source": "https://onepiece.fandom.com/wiki/Julius"
+  },
+  {
+    "name": "Jumper",
+    "source": "https://onepiece.fandom.com/wiki/Jumper"
+  },
+  {
+    "name": "Junan",
+    "source": "https://onepiece.fandom.com/wiki/Junan"
+  },
+  {
+    "name": "Kadar",
+    "source": "https://onepiece.fandom.com/wiki/Kadar"
+  },
+  {
+    "name": "Kagero",
+    "source": "https://onepiece.fandom.com/wiki/Kagero"
+  },
+  {
+    "name": "Kagikko",
+    "source": "https://onepiece.fandom.com/wiki/Kagikko"
+  },
+  {
+    "name": "Kairen",
+    "source": "https://onepiece.fandom.com/wiki/Kairen"
+  },
+  {
+    "name": "Kairiken",
+    "source": "https://onepiece.fandom.com/wiki/Kairiken"
+  },
+  {
+    "name": "Kairo Kureyo",
+    "source": "https://onepiece.fandom.com/wiki/Kairo_Kureyo"
+  },
+  {
+    "name": "Kaku (Wano)",
+    "source": "https://onepiece.fandom.com/wiki/Kaku_(Wano)"
+  },
+  {
+    "name": "Kakukaku",
+    "source": "https://onepiece.fandom.com/wiki/Kakukaku"
+  },
+  {
+    "name": "Kakunoshin",
+    "source": "https://onepiece.fandom.com/wiki/Kakunoshin"
+  },
+  {
+    "name": "Kamakirigirl",
+    "source": "https://onepiece.fandom.com/wiki/Kamakirigirl"
+  },
+  {
+    "name": "Kamekichi",
+    "source": "https://onepiece.fandom.com/wiki/Kamekichi"
+  },
+  {
+    "name": "Kaneshiro",
+    "source": "https://onepiece.fandom.com/wiki/Kaneshiro"
+  },
+  {
+    "name": "Kanezenny",
+    "source": "https://onepiece.fandom.com/wiki/Kanezenny"
+  },
+  {
+    "name": "Karin",
+    "source": "https://onepiece.fandom.com/wiki/Karin"
+  },
+  {
+    "name": "Kasa",
+    "source": "https://onepiece.fandom.com/wiki/Kasa"
+  },
+  {
+    "name": "Kasagoba",
+    "source": "https://onepiece.fandom.com/wiki/Kasagoba"
+  },
+  {
+    "name": "Kashigami",
+    "source": "https://onepiece.fandom.com/wiki/Kashigami"
+  },
+  {
+    "name": "Kashigami's Child",
+    "source": "https://onepiece.fandom.com/wiki/Kashigami%27s_Child"
+  },
+  {
+    "name": "Katsuzo",
+    "source": "https://onepiece.fandom.com/wiki/Katsuzo"
+  },
+  {
+    "name": "Kazenbo",
+    "source": "https://onepiece.fandom.com/wiki/Kazenbo"
+  },
+  {
+    "name": "Kebi",
+    "source": "https://onepiece.fandom.com/wiki/Kebi"
+  },
+  {
+    "name": "Keith",
+    "source": "https://onepiece.fandom.com/wiki/Keith"
+  },
+  {
+    "name": "Kentauros",
+    "source": "https://onepiece.fandom.com/wiki/Kentauros"
+  },
+  {
+    "name": "Kibagaeru",
+    "source": "https://onepiece.fandom.com/wiki/Kibagaeru"
+  },
+  {
+    "name": "Kibin",
+    "source": "https://onepiece.fandom.com/wiki/Kibin"
+  },
+  {
+    "name": "Kiev",
+    "source": "https://onepiece.fandom.com/wiki/Kiev"
+  },
+  {
+    "name": "Kikipatsu",
+    "source": "https://onepiece.fandom.com/wiki/Kikipatsu"
+  },
+  {
+    "name": "Killkhan",
+    "source": "https://onepiece.fandom.com/wiki/Killkhan"
+  },
+  {
+    "name": "Kimel",
+    "source": "https://onepiece.fandom.com/wiki/Kimel"
+  },
+  {
+    "name": "Kinbo",
+    "source": "https://onepiece.fandom.com/wiki/Kinbo"
+  },
+  {
+    "name": "Kinga",
+    "source": "https://onepiece.fandom.com/wiki/Kinga"
+  },
+  {
+    "name": "Kinoko",
+    "source": "https://onepiece.fandom.com/wiki/Kinoko"
+  },
+  {
+    "name": "Kirinkodanuki",
+    "source": "https://onepiece.fandom.com/wiki/Kirinkodanuki"
+  },
+  {
+    "name": "Kirintauros",
+    "source": "https://onepiece.fandom.com/wiki/Kirintauros"
+  },
+  {
+    "name": "Kisegawa",
+    "source": "https://onepiece.fandom.com/wiki/Kisegawa"
+  },
+  {
+    "name": "Kitton",
+    "source": "https://onepiece.fandom.com/wiki/Kitton"
+  },
+  {
+    "name": "Kobe",
+    "source": "https://onepiece.fandom.com/wiki/Kobe"
+  },
+  {
+    "name": "Koda",
+    "source": "https://onepiece.fandom.com/wiki/Koda"
+  },
+  {
+    "name": "Koito",
+    "source": "https://onepiece.fandom.com/wiki/Koito"
+  },
+  {
+    "name": "Koiwa",
+    "source": "https://onepiece.fandom.com/wiki/Koiwa"
+  },
+  {
+    "name": "Kojuro",
+    "source": "https://onepiece.fandom.com/wiki/Kojuro"
+  },
+  {
+    "name": "Komakkov",
+    "source": "https://onepiece.fandom.com/wiki/Komakkov"
+  },
+  {
+    "name": "Komane",
+    "source": "https://onepiece.fandom.com/wiki/Komane"
+  },
+  {
+    "name": "Konbu",
+    "source": "https://onepiece.fandom.com/wiki/Konbu"
+  },
+  {
+    "name": "Kop",
+    "source": "https://onepiece.fandom.com/wiki/Kop"
+  },
+  {
+    "name": "Koshi Falcon",
+    "source": "https://onepiece.fandom.com/wiki/Koshi_Falcon"
+  },
+  {
+    "name": "Kotatsu",
+    "source": "https://onepiece.fandom.com/wiki/Kotatsu"
+  },
+  {
+    "name": "Koyama",
+    "source": "https://onepiece.fandom.com/wiki/Koyama"
+  },
+  {
+    "name": "Koze and Packy",
+    "source": "https://onepiece.fandom.com/wiki/Koze_and_Packy"
+  },
+  {
+    "name": "Kukai",
+    "source": "https://onepiece.fandom.com/wiki/Kukai"
+  },
+  {
+    "name": "Kumadori Yamanbako",
+    "source": "https://onepiece.fandom.com/wiki/Kumadori_Yamanbako"
+  },
+  {
+    "name": "Kumagoro",
+    "source": "https://onepiece.fandom.com/wiki/Kumagoro"
+  },
+  {
+    "name": "Kuni",
+    "source": "https://onepiece.fandom.com/wiki/Kuni"
+  },
+  {
+    "name": "Kunyun",
+    "source": "https://onepiece.fandom.com/wiki/Kunyun"
+  },
+  {
+    "name": "Kurokoma",
+    "source": "https://onepiece.fandom.com/wiki/Kurokoma"
+  },
+  {
+    "name": "Kurosawa",
+    "source": "https://onepiece.fandom.com/wiki/Kurosawa"
+  },
+  {
+    "name": "Kurotsuru",
+    "source": "https://onepiece.fandom.com/wiki/Kurotsuru"
+  },
+  {
+    "name": "Kyuji",
+    "source": "https://onepiece.fandom.com/wiki/Kyuji"
+  },
+  {
+    "name": "Kyukyu",
+    "source": "https://onepiece.fandom.com/wiki/Kyukyu"
+  },
+  {
+    "name": "Lacroix",
+    "source": "https://onepiece.fandom.com/wiki/Lacroix"
+  },
+  {
+    "name": "Lacuba",
+    "source": "https://onepiece.fandom.com/wiki/Lacuba"
+  },
+  {
+    "name": "Lady Tree",
+    "source": "https://onepiece.fandom.com/wiki/Lady_Tree"
+  },
+  {
+    "name": "Laskey",
+    "source": "https://onepiece.fandom.com/wiki/Laskey"
+  },
+  {
+    "name": "Lemoncheese",
+    "source": "https://onepiece.fandom.com/wiki/Lemoncheese"
+  },
+  {
+    "name": "Leonero",
+    "source": "https://onepiece.fandom.com/wiki/Leonero"
+  },
+  {
+    "name": "Lily",
+    "source": "https://onepiece.fandom.com/wiki/Lily"
+  },
+  {
+    "name": "Linaria",
+    "source": "https://onepiece.fandom.com/wiki/Linaria"
+  },
+  {
+    "name": "Lines",
+    "source": "https://onepiece.fandom.com/wiki/Lines"
+  },
+  {
+    "name": "Lionbuta",
+    "source": "https://onepiece.fandom.com/wiki/Lionbuta"
+  },
+  {
+    "name": "Lip Doughty",
+    "source": "https://onepiece.fandom.com/wiki/Lip_Doughty"
+  },
+  {
+    "name": "Lord of the Coast (Long Ring Long Land)",
+    "source": "https://onepiece.fandom.com/wiki/Lord_of_the_Coast_(Long_Ring_Long_Land)"
+  },
+  {
+    "name": "Love",
+    "source": "https://onepiece.fandom.com/wiki/Love"
+  },
+  {
+    "name": "Lulis",
+    "source": "https://onepiece.fandom.com/wiki/Lulis"
+  },
+  {
+    "name": "Macro (Automaton)",
+    "source": "https://onepiece.fandom.com/wiki/Macro_(Automaton)"
+  },
+  {
+    "name": "Madilloman",
+    "source": "https://onepiece.fandom.com/wiki/Madilloman"
+  },
+  {
+    "name": "Mag",
+    "source": "https://onepiece.fandom.com/wiki/Mag"
+  },
+  {
+    "name": "Maidy",
+    "source": "https://onepiece.fandom.com/wiki/Maidy"
+  },
+  {
+    "name": "Maki",
+    "source": "https://onepiece.fandom.com/wiki/Maki"
+  },
+  {
+    "name": "Makino's Child",
+    "source": "https://onepiece.fandom.com/wiki/Makino%27s_Child"
+  },
+  {
+    "name": "Makko",
+    "source": "https://onepiece.fandom.com/wiki/Makko"
+  },
+  {
+    "name": "Mani",
+    "source": "https://onepiece.fandom.com/wiki/Mani"
+  },
+  {
+    "name": "Manjaro",
+    "source": "https://onepiece.fandom.com/wiki/Manjaro"
+  },
+  {
+    "name": "Margarita",
+    "source": "https://onepiece.fandom.com/wiki/Margarita"
+  },
+  {
+    "name": "Mari",
+    "source": "https://onepiece.fandom.com/wiki/Mari"
+  },
+  {
+    "name": "Maria Napole",
+    "source": "https://onepiece.fandom.com/wiki/Maria_Napole"
+  },
+  {
+    "name": "Marie",
+    "source": "https://onepiece.fandom.com/wiki/Marie"
+  },
+  {
+    "name": "Marilyn",
+    "source": "https://onepiece.fandom.com/wiki/Marilyn"
+  },
+  {
+    "name": "Marin",
+    "source": "https://onepiece.fandom.com/wiki/Marin"
+  },
+  {
+    "name": "Mario",
+    "source": "https://onepiece.fandom.com/wiki/Mario"
+  },
+  {
+    "name": "Marumieta",
+    "source": "https://onepiece.fandom.com/wiki/Marumieta"
+  },
+  {
+    "name": "Mash",
+    "source": "https://onepiece.fandom.com/wiki/Mash"
+  },
+  {
+    "name": "Mashikaku (Marine)",
+    "source": "https://onepiece.fandom.com/wiki/Mashikaku_(Marine)"
+  },
+  {
+    "name": "Massui",
+    "source": "https://onepiece.fandom.com/wiki/Massui"
+  },
+  {
+    "name": "Master",
+    "source": "https://onepiece.fandom.com/wiki/Master"
+  },
+  {
+    "name": "Matryo Princesses",
+    "source": "https://onepiece.fandom.com/wiki/Matryo_Princesses"
+  },
+  {
+    "name": "Maujii",
+    "source": "https://onepiece.fandom.com/wiki/Maujii"
+  },
+  {
+    "name": "MAX Marx",
+    "source": "https://onepiece.fandom.com/wiki/MAX_Marx"
+  },
+  {
+    "name": "Mayushika",
+    "source": "https://onepiece.fandom.com/wiki/Mayushika"
+  },
+  {
+    "name": "Meadows",
+    "source": "https://onepiece.fandom.com/wiki/Meadows"
+  },
+  {
+    "name": "Mecha-Shark",
+    "source": "https://onepiece.fandom.com/wiki/Mecha-Shark"
+  },
+  {
+    "name": "Mero",
+    "source": "https://onepiece.fandom.com/wiki/Mero"
+  },
+  {
+    "name": "Mezasuzowan Pisuo",
+    "source": "https://onepiece.fandom.com/wiki/Mezasuzowan_Pisuo"
+  },
+  {
+    "name": "Mihar",
+    "source": "https://onepiece.fandom.com/wiki/Mihar"
+  },
+  {
+    "name": "Mikio Itoo",
+    "source": "https://onepiece.fandom.com/wiki/Mikio_Itoo"
+  },
+  {
+    "name": "Miles",
+    "source": "https://onepiece.fandom.com/wiki/Miles"
+  },
+  {
+    "name": "Milo",
+    "source": "https://onepiece.fandom.com/wiki/Milo"
+  },
+  {
+    "name": "Minatomo (East Blue)",
+    "source": "https://onepiece.fandom.com/wiki/Minatomo_(East_Blue)"
+  },
+  {
+    "name": "Minoruba",
+    "source": "https://onepiece.fandom.com/wiki/Minoruba"
+  },
+  {
+    "name": "Mishoin Cashible",
+    "source": "https://onepiece.fandom.com/wiki/Mishoin_Cashible"
+  },
+  {
+    "name": "Miss Catherina",
+    "source": "https://onepiece.fandom.com/wiki/Miss_Catherina"
+  },
+  {
+    "name": "Misty",
+    "source": "https://onepiece.fandom.com/wiki/Misty"
+  },
+  {
+    "name": "Mizerka",
+    "source": "https://onepiece.fandom.com/wiki/Mizerka"
+  },
+  {
+    "name": "Mizuira",
+    "source": "https://onepiece.fandom.com/wiki/Mizuira"
+  },
+  {
+    "name": "Mizuta Madaisuki",
+    "source": "https://onepiece.fandom.com/wiki/Mizuta_Madaisuki"
+  },
+  {
+    "name": "Mizuta Mawaritosuki",
+    "source": "https://onepiece.fandom.com/wiki/Mizuta_Mawaritosuki"
+  },
+  {
+    "name": "Moai",
+    "source": "https://onepiece.fandom.com/wiki/Moai"
+  },
+  {
+    "name": "MocDonald",
+    "source": "https://onepiece.fandom.com/wiki/MocDonald"
+  },
+  {
+    "name": "Mochi",
+    "source": "https://onepiece.fandom.com/wiki/Mochi"
+  },
+  {
+    "name": "Monda",
+    "source": "https://onepiece.fandom.com/wiki/Monda"
+  },
+  {
+    "name": "Monjii",
+    "source": "https://onepiece.fandom.com/wiki/Monjii"
+  },
+  {
+    "name": "Monjiro",
+    "source": "https://onepiece.fandom.com/wiki/Monjiro"
+  },
+  {
+    "name": "Moodie",
+    "source": "https://onepiece.fandom.com/wiki/Moodie"
+  },
+  {
+    "name": "Moon Isaac Jr.",
+    "source": "https://onepiece.fandom.com/wiki/Moon_Isaac_Jr."
+  },
+  {
+    "name": "Moqueca",
+    "source": "https://onepiece.fandom.com/wiki/Moqueca"
+  },
+  {
+    "name": "Mornin",
+    "source": "https://onepiece.fandom.com/wiki/Mornin"
+  },
+  {
+    "name": "Mosh",
+    "source": "https://onepiece.fandom.com/wiki/Mosh"
+  },
+  {
+    "name": "Motobaro",
+    "source": "https://onepiece.fandom.com/wiki/Motobaro"
+  },
+  {
+    "name": "Mottled",
+    "source": "https://onepiece.fandom.com/wiki/Mottled"
+  },
+  {
+    "name": "Motzel",
+    "source": "https://onepiece.fandom.com/wiki/Motzel"
+  },
+  {
+    "name": "Mounblutain",
+    "source": "https://onepiece.fandom.com/wiki/Mounblutain"
+  },
+  {
+    "name": "Mountain God",
+    "source": "https://onepiece.fandom.com/wiki/Mountain_God"
+  },
+  {
+    "name": "Mountain Ricky",
+    "source": "https://onepiece.fandom.com/wiki/Mountain_Ricky"
+  },
+  {
+    "name": "Mouseman",
+    "source": "https://onepiece.fandom.com/wiki/Mouseman"
+  },
+  {
+    "name": "Mouthto Mouthyan",
+    "source": "https://onepiece.fandom.com/wiki/Mouthto_Mouthyan"
+  },
+  {
+    "name": "Moyle",
+    "source": "https://onepiece.fandom.com/wiki/Moyle"
+  },
+  {
+    "name": "Mozambia",
+    "source": "https://onepiece.fandom.com/wiki/Mozambia"
+  },
+  {
+    "name": "Mr. 10",
+    "source": "https://onepiece.fandom.com/wiki/Mr._10"
+  },
+  {
+    "name": "Mr. Beans",
+    "source": "https://onepiece.fandom.com/wiki/Mr._Beans"
+  },
+  {
+    "name": "Mr. Love",
+    "source": "https://onepiece.fandom.com/wiki/Mr._Love"
+  },
+  {
+    "name": "Mr. Mellow",
+    "source": "https://onepiece.fandom.com/wiki/Mr._Mellow"
+  },
+  {
+    "name": "Mr. Momora",
+    "source": "https://onepiece.fandom.com/wiki/Mr._Momora"
+  },
+  {
+    "name": "Mr. Shimizu",
+    "source": "https://onepiece.fandom.com/wiki/Mr._Shimizu"
+  },
+  {
+    "name": "Muchana",
+    "source": "https://onepiece.fandom.com/wiki/Muchana"
+  },
+  {
+    "name": "Mugren",
+    "source": "https://onepiece.fandom.com/wiki/Mugren"
+  },
+  {
+    "name": "Mukkashimi Tower",
+    "source": "https://onepiece.fandom.com/wiki/Mukkashimi_Tower"
+  },
+  {
+    "name": "Mummy Mee",
+    "source": "https://onepiece.fandom.com/wiki/Mummy_Mee"
+  },
+  {
+    "name": "Muret",
+    "source": "https://onepiece.fandom.com/wiki/Muret"
+  },
+  {
+    "name": "Muti",
+    "source": "https://onepiece.fandom.com/wiki/Muti"
+  },
+  {
+    "name": "Nakaiwa",
+    "source": "https://onepiece.fandom.com/wiki/Nakaiwa"
+  },
+  {
+    "name": "Nanday",
+    "source": "https://onepiece.fandom.com/wiki/Nanday"
+  },
+  {
+    "name": "Nangi",
+    "source": "https://onepiece.fandom.com/wiki/Nangi"
+  },
+  {
+    "name": "Nashi",
+    "source": "https://onepiece.fandom.com/wiki/Nashi"
+  },
+  {
+    "name": "Natto",
+    "source": "https://onepiece.fandom.com/wiki/Natto"
+  },
+  {
+    "name": "Needle God",
+    "source": "https://onepiece.fandom.com/wiki/Needle_God"
+  },
+  {
+    "name": "Neggy",
+    "source": "https://onepiece.fandom.com/wiki/Neggy"
+  },
+  {
+    "name": "Negikuma Maria",
+    "source": "https://onepiece.fandom.com/wiki/Negikuma_Maria"
+  },
+  {
+    "name": "Nekozaemon",
+    "source": "https://onepiece.fandom.com/wiki/Nekozaemon"
+  },
+  {
+    "name": "Neoki",
+    "source": "https://onepiece.fandom.com/wiki/Neoki"
+  },
+  {
+    "name": "Nerine",
+    "source": "https://onepiece.fandom.com/wiki/Nerine"
+  },
+  {
+    "name": "Nigeratta",
+    "source": "https://onepiece.fandom.com/wiki/Nigeratta"
+  },
+  {
+    "name": "Nightcrab Girl",
+    "source": "https://onepiece.fandom.com/wiki/Nightcrab_Girl"
+  },
+  {
+    "name": "Nika",
+    "source": "https://onepiece.fandom.com/wiki/Nika"
+  },
+  {
+    "name": "Ninth",
+    "source": "https://onepiece.fandom.com/wiki/Ninth"
+  },
+  {
+    "name": "Noble Croc",
+    "source": "https://onepiece.fandom.com/wiki/Noble_Croc"
+  },
+  {
+    "name": "Nodoi Wakan",
+    "source": "https://onepiece.fandom.com/wiki/Nodoi_Wakan"
+  },
+  {
+    "name": "Nokokuwa Police",
+    "source": "https://onepiece.fandom.com/wiki/Nokokuwa_Police"
+  },
+  {
+    "name": "Nokotti",
+    "source": "https://onepiece.fandom.com/wiki/Nokotti"
+  },
+  {
+    "name": "Nola",
+    "source": "https://onepiece.fandom.com/wiki/Nola"
+  },
+  {
+    "name": "Nora Gitsune",
+    "source": "https://onepiece.fandom.com/wiki/Nora_Gitsune"
+  },
+  {
+    "name": "Noriko",
+    "source": "https://onepiece.fandom.com/wiki/Noriko"
+  },
+  {
+    "name": "Norinosuke",
+    "source": "https://onepiece.fandom.com/wiki/Norinosuke"
+  },
+  {
+    "name": "Nosgarl",
+    "source": "https://onepiece.fandom.com/wiki/Nosgarl"
+  },
+  {
+    "name": "Nubon",
+    "source": "https://onepiece.fandom.com/wiki/Nubon"
+  },
+  {
+    "name": "Nugire Yainu",
+    "source": "https://onepiece.fandom.com/wiki/Nugire_Yainu"
+  },
+  {
+    "name": "Nure-Onna",
+    "source": "https://onepiece.fandom.com/wiki/Nure-Onna"
+  },
+  {
+    "name": "Nyasha",
+    "source": "https://onepiece.fandom.com/wiki/Nyasha"
+  },
+  {
+    "name": "Nyornyo Nyarmani",
+    "source": "https://onepiece.fandom.com/wiki/Nyornyo_Nyarmani"
+  },
+  {
+    "name": "Oide",
+    "source": "https://onepiece.fandom.com/wiki/Oide"
+  },
+  {
+    "name": "Oiwa",
+    "source": "https://onepiece.fandom.com/wiki/Oiwa"
+  },
+  {
+    "name": "Okame",
+    "source": "https://onepiece.fandom.com/wiki/Okame"
+  },
+  {
+    "name": "Okome",
+    "source": "https://onepiece.fandom.com/wiki/Okome"
+  },
+  {
+    "name": "Olav",
+    "source": "https://onepiece.fandom.com/wiki/Olav"
+  },
+  {
+    "name": "Oran",
+    "source": "https://onepiece.fandom.com/wiki/Oran"
+  },
+  {
+    "name": "Ossamondo",
+    "source": "https://onepiece.fandom.com/wiki/Ossamondo"
+  },
+  {
+    "name": "Ottoland",
+    "source": "https://onepiece.fandom.com/wiki/Ottoland"
+  },
+  {
+    "name": "Palms",
+    "source": "https://onepiece.fandom.com/wiki/Palms"
+  },
+  {
+    "name": "Pandawomanmi",
+    "source": "https://onepiece.fandom.com/wiki/Pandawomanmi"
+  },
+  {
+    "name": "Pankuta Dakeyan",
+    "source": "https://onepiece.fandom.com/wiki/Pankuta_Dakeyan"
+  },
+  {
+    "name": "Papaneel",
+    "source": "https://onepiece.fandom.com/wiki/Papaneel"
+  },
+  {
+    "name": "Papas",
+    "source": "https://onepiece.fandom.com/wiki/Papas"
+  },
+  {
+    "name": "Part",
+    "source": "https://onepiece.fandom.com/wiki/Part"
+  },
+  {
+    "name": "Pascia",
+    "source": "https://onepiece.fandom.com/wiki/Pascia"
+  },
+  {
+    "name": "Pavlik",
+    "source": "https://onepiece.fandom.com/wiki/Pavlik"
+  },
+  {
+    "name": "Pekkori",
+    "source": "https://onepiece.fandom.com/wiki/Pekkori"
+  },
+  {
+    "name": "Pellini",
+    "source": "https://onepiece.fandom.com/wiki/Pellini"
+  },
+  {
+    "name": "Peppoko",
+    "source": "https://onepiece.fandom.com/wiki/Peppoko"
+  },
+  {
+    "name": "Petermoo",
+    "source": "https://onepiece.fandom.com/wiki/Petermoo"
+  },
+  {
+    "name": "Pike",
+    "source": "https://onepiece.fandom.com/wiki/Pike"
+  },
+  {
+    "name": "Pinky",
+    "source": "https://onepiece.fandom.com/wiki/Pinky"
+  },
+  {
+    "name": "Pisaro",
+    "source": "https://onepiece.fandom.com/wiki/Pisaro"
+  },
+  {
+    "name": "Pluming",
+    "source": "https://onepiece.fandom.com/wiki/Pluming"
+  },
+  {
+    "name": "Pomp",
+    "source": "https://onepiece.fandom.com/wiki/Pomp"
+  },
+  {
+    "name": "Poppoko",
+    "source": "https://onepiece.fandom.com/wiki/Poppoko"
+  },
+  {
+    "name": "Poppy",
+    "source": "https://onepiece.fandom.com/wiki/Poppy"
+  },
+  {
+    "name": "Poro",
+    "source": "https://onepiece.fandom.com/wiki/Poro"
+  },
+  {
+    "name": "Potaufeu",
+    "source": "https://onepiece.fandom.com/wiki/Potaufeu"
+  },
+  {
+    "name": "Potsun",
+    "source": "https://onepiece.fandom.com/wiki/Potsun"
+  },
+  {
+    "name": "Pudos",
+    "source": "https://onepiece.fandom.com/wiki/Pudos"
+  },
+  {
+    "name": "Puppu",
+    "source": "https://onepiece.fandom.com/wiki/Puppu"
+  },
+  {
+    "name": "Quincy",
+    "source": "https://onepiece.fandom.com/wiki/Quincy"
+  },
+  {
+    "name": "Rabbitman",
+    "source": "https://onepiece.fandom.com/wiki/Rabbitman"
+  },
+  {
+    "name": "Raideen",
+    "source": "https://onepiece.fandom.com/wiki/Raideen"
+  },
+  {
+    "name": "Rakuda",
+    "source": "https://onepiece.fandom.com/wiki/Rakuda"
+  },
+  {
+    "name": "Rakushitemo Terusubehainaika",
+    "source": "https://onepiece.fandom.com/wiki/Rakushitemo_Terusubehainaika"
+  },
+  {
+    "name": "Ramba",
+    "source": "https://onepiece.fandom.com/wiki/Ramba"
+  },
+  {
+    "name": "Ramen",
+    "source": "https://onepiece.fandom.com/wiki/Ramen"
+  },
+  {
+    "name": "Rampo",
+    "source": "https://onepiece.fandom.com/wiki/Rampo"
+  },
+  {
+    "name": "Ratatoskr",
+    "source": "https://onepiece.fandom.com/wiki/Ratatoskr"
+  },
+  {
+    "name": "Ratel",
+    "source": "https://onepiece.fandom.com/wiki/Ratel"
+  },
+  {
+    "name": "Reck",
+    "source": "https://onepiece.fandom.com/wiki/Reck"
+  },
+  {
+    "name": "Recycle-Wan",
+    "source": "https://onepiece.fandom.com/wiki/Recycle-Wan"
+  },
+  {
+    "name": "Redwolf",
+    "source": "https://onepiece.fandom.com/wiki/Redwolf"
+  },
+  {
+    "name": "Reforte",
+    "source": "https://onepiece.fandom.com/wiki/Reforte"
+  },
+  {
+    "name": "Renona Topakka",
+    "source": "https://onepiece.fandom.com/wiki/Renona_Topakka"
+  },
+  {
+    "name": "Rindo",
+    "source": "https://onepiece.fandom.com/wiki/Rindo"
+  },
+  {
+    "name": "Rint",
+    "source": "https://onepiece.fandom.com/wiki/Rint"
+  },
+  {
+    "name": "Ripper",
+    "source": "https://onepiece.fandom.com/wiki/Ripper"
+  },
+  {
+    "name": "Ririka",
+    "source": "https://onepiece.fandom.com/wiki/Ririka"
+  },
+  {
+    "name": "Risky Brothers (Zombies)",
+    "source": "https://onepiece.fandom.com/wiki/Risky_Brothers_(Zombies)"
+  },
+  {
+    "name": "Risky Brothers",
+    "source": "https://onepiece.fandom.com/wiki/Risky_Brothers"
+  },
+  {
+    "name": "Rivers",
+    "source": "https://onepiece.fandom.com/wiki/Rivers"
+  },
+  {
+    "name": "Robson",
+    "source": "https://onepiece.fandom.com/wiki/Robson"
+  },
+  {
+    "name": "Roche",
+    "source": "https://onepiece.fandom.com/wiki/Roche"
+  },
+  {
+    "name": "Rock",
+    "source": "https://onepiece.fandom.com/wiki/Rock"
+  },
+  {
+    "name": "Roji",
+    "source": "https://onepiece.fandom.com/wiki/Roji"
+  },
+  {
+    "name": "Rokkaku",
+    "source": "https://onepiece.fandom.com/wiki/Rokkaku"
+  },
+  {
+    "name": "Ross",
+    "source": "https://onepiece.fandom.com/wiki/Ross"
+  },
+  {
+    "name": "Rowing",
+    "source": "https://onepiece.fandom.com/wiki/Rowing"
+  },
+  {
+    "name": "Roxanne",
+    "source": "https://onepiece.fandom.com/wiki/Roxanne"
+  },
+  {
+    "name": "Royder",
+    "source": "https://onepiece.fandom.com/wiki/Royder"
+  },
+  {
+    "name": "Run",
+    "source": "https://onepiece.fandom.com/wiki/Run"
+  },
+  {
+    "name": "Rush",
+    "source": "https://onepiece.fandom.com/wiki/Rush"
+  },
+  {
+    "name": "Saber",
+    "source": "https://onepiece.fandom.com/wiki/Saber"
+  },
+  {
+    "name": "Saikoro",
+    "source": "https://onepiece.fandom.com/wiki/Saikoro"
+  },
+  {
+    "name": "Saitank",
+    "source": "https://onepiece.fandom.com/wiki/Saitank"
+  },
+  {
+    "name": "Sam",
+    "source": "https://onepiece.fandom.com/wiki/Sam"
+  },
+  {
+    "name": "Samosa",
+    "source": "https://onepiece.fandom.com/wiki/Samosa"
+  },
+  {
+    "name": "Samurai Batts",
+    "source": "https://onepiece.fandom.com/wiki/Samurai_Batts"
+  },
+  {
+    "name": "Sancrin",
+    "source": "https://onepiece.fandom.com/wiki/Sancrin"
+  },
+  {
+    "name": "Sandayu",
+    "source": "https://onepiece.fandom.com/wiki/Sandayu"
+  },
+  {
+    "name": "Sapi",
+    "source": "https://onepiece.fandom.com/wiki/Sapi"
+  },
+  {
+    "name": "Sarai",
+    "source": "https://onepiece.fandom.com/wiki/Sarai"
+  },
+  {
+    "name": "Sarfunkel",
+    "source": "https://onepiece.fandom.com/wiki/Sarfunkel"
+  },
+  {
+    "name": "Saru",
+    "source": "https://onepiece.fandom.com/wiki/Saru"
+  },
+  {
+    "name": "Sarutobi",
+    "source": "https://onepiece.fandom.com/wiki/Sarutobi"
+  },
+  {
+    "name": "Sauce",
+    "source": "https://onepiece.fandom.com/wiki/Sauce"
+  },
+  {
+    "name": "Scales",
+    "source": "https://onepiece.fandom.com/wiki/Scales"
+  },
+  {
+    "name": "Schollzo",
+    "source": "https://onepiece.fandom.com/wiki/Schollzo"
+  },
+  {
+    "name": "Scimitarta",
+    "source": "https://onepiece.fandom.com/wiki/Scimitarta"
+  },
+  {
+    "name": "Scorpionlady",
+    "source": "https://onepiece.fandom.com/wiki/Scorpionlady"
+  },
+  {
+    "name": "Sea Boar",
+    "source": "https://onepiece.fandom.com/wiki/Sea_Boar"
+  },
+  {
+    "name": "Seamars",
+    "source": "https://onepiece.fandom.com/wiki/Seamars"
+  },
+  {
+    "name": "Seira",
+    "source": "https://onepiece.fandom.com/wiki/Seira"
+  },
+  {
+    "name": "Seki",
+    "source": "https://onepiece.fandom.com/wiki/Seki"
+  },
+  {
+    "name": "Sennorikyuru",
+    "source": "https://onepiece.fandom.com/wiki/Sennorikyuru"
+  },
+  {
+    "name": "Serizawa",
+    "source": "https://onepiece.fandom.com/wiki/Serizawa"
+  },
+  {
+    "name": "Shanba",
+    "source": "https://onepiece.fandom.com/wiki/Shanba"
+  },
+  {
+    "name": "Sharinguru",
+    "source": "https://onepiece.fandom.com/wiki/Sharinguru"
+  },
+  {
+    "name": "Shikon Kettai",
+    "source": "https://onepiece.fandom.com/wiki/Shikon_Kettai"
+  },
+  {
+    "name": "Shin Detamaruka",
+    "source": "https://onepiece.fandom.com/wiki/Shin_Detamaruka"
+  },
+  {
+    "name": "Shin Jaiya",
+    "source": "https://onepiece.fandom.com/wiki/Shin_Jaiya"
+  },
+  {
+    "name": "Shine",
+    "source": "https://onepiece.fandom.com/wiki/Shine"
+  },
+  {
+    "name": "Shinosuke",
+    "source": "https://onepiece.fandom.com/wiki/Shinosuke"
+  },
+  {
+    "name": "Shioyaki",
+    "source": "https://onepiece.fandom.com/wiki/Shioyaki"
+  },
+  {
+    "name": "Sicily",
+    "source": "https://onepiece.fandom.com/wiki/Sicily"
+  },
+  {
+    "name": "Sig",
+    "source": "https://onepiece.fandom.com/wiki/Sig"
+  },
+  {
+    "name": "Skull",
+    "source": "https://onepiece.fandom.com/wiki/Skull"
+  },
+  {
+    "name": "Sleepy",
+    "source": "https://onepiece.fandom.com/wiki/Sleepy"
+  },
+  {
+    "name": "Smooge",
+    "source": "https://onepiece.fandom.com/wiki/Smooge"
+  },
+  {
+    "name": "Snakeman (Gifter)",
+    "source": "https://onepiece.fandom.com/wiki/Snakeman_(Gifter)"
+  },
+  {
+    "name": "Some",
+    "source": "https://onepiece.fandom.com/wiki/Some"
+  },
+  {
+    "name": "Sonieh",
+    "source": "https://onepiece.fandom.com/wiki/Sonieh"
+  },
+  {
+    "name": "Sora",
+    "source": "https://onepiece.fandom.com/wiki/Sora"
+  },
+  {
+    "name": "Sora (fictional)",
+    "source": "https://onepiece.fandom.com/wiki/Sora_(fictional)"
+  },
+  {
+    "name": "Soro",
+    "source": "https://onepiece.fandom.com/wiki/Soro"
+  },
+  {
+    "name": "Spacey",
+    "source": "https://onepiece.fandom.com/wiki/Spacey"
+  },
+  {
+    "name": "Spartan",
+    "source": "https://onepiece.fandom.com/wiki/Spartan"
+  },
+  {
+    "name": "Spector",
+    "source": "https://onepiece.fandom.com/wiki/Spector"
+  },
+  {
+    "name": "Speed Jiru",
+    "source": "https://onepiece.fandom.com/wiki/Speed_Jiru"
+  },
+  {
+    "name": "Splash and Splatter",
+    "source": "https://onepiece.fandom.com/wiki/Splash_and_Splatter"
+  },
+  {
+    "name": "Spoil",
+    "source": "https://onepiece.fandom.com/wiki/Spoil"
+  },
+  {
+    "name": "Stalker",
+    "source": "https://onepiece.fandom.com/wiki/Stalker"
+  },
+  {
+    "name": "Stefan",
+    "source": "https://onepiece.fandom.com/wiki/Stefan"
+  },
+  {
+    "name": "Stevie",
+    "source": "https://onepiece.fandom.com/wiki/Stevie"
+  },
+  {
+    "name": "Stomp",
+    "source": "https://onepiece.fandom.com/wiki/Stomp"
+  },
+  {
+    "name": "Stroganoff",
+    "source": "https://onepiece.fandom.com/wiki/Stroganoff"
+  },
+  {
+    "name": "Sugamichi and Warazane",
+    "source": "https://onepiece.fandom.com/wiki/Sugamichi_and_Warazane"
+  },
+  {
+    "name": "Sukare Karehosui",
+    "source": "https://onepiece.fandom.com/wiki/Sukare_Karehosui"
+  },
+  {
+    "name": "Sukare Tainen",
+    "source": "https://onepiece.fandom.com/wiki/Sukare_Tainen"
+  },
+  {
+    "name": "Suke",
+    "source": "https://onepiece.fandom.com/wiki/Suke"
+  },
+  {
+    "name": "Sukoshiba Kanishitoru",
+    "source": "https://onepiece.fandom.com/wiki/Sukoshiba_Kanishitoru"
+  },
+  {
+    "name": "Sukune",
+    "source": "https://onepiece.fandom.com/wiki/Sukune"
+  },
+  {
+    "name": "Suzume",
+    "source": "https://onepiece.fandom.com/wiki/Suzume"
+  },
+  {
+    "name": "Taka",
+    "source": "https://onepiece.fandom.com/wiki/Taka"
+  },
+  {
+    "name": "Tamikebao",
+    "source": "https://onepiece.fandom.com/wiki/Tamikebao"
+  },
+  {
+    "name": "Tabuhachiro",
+    "source": "https://onepiece.fandom.com/wiki/Tabuhachiro"
+  },
+  {
+    "name": "Takao",
+    "source": "https://onepiece.fandom.com/wiki/Takao"
+  },
+  {
+    "name": "Take",
+    "source": "https://onepiece.fandom.com/wiki/Take"
+  },
+  {
+    "name": "Tama (Sphinx)",
+    "source": "https://onepiece.fandom.com/wiki/Tama_(Sphinx)"
+  },
+  {
+    "name": "Tamachibi",
+    "source": "https://onepiece.fandom.com/wiki/Tamachibi"
+  },
+  {
+    "name": "Tank Lepanto",
+    "source": "https://onepiece.fandom.com/wiki/Tank_Lepanto"
+  },
+  {
+    "name": "Tansui",
+    "source": "https://onepiece.fandom.com/wiki/Tansui"
+  },
+  {
+    "name": "Tarara",
+    "source": "https://onepiece.fandom.com/wiki/Tarara"
+  },
+  {
+    "name": "Taroimo",
+    "source": "https://onepiece.fandom.com/wiki/Taroimo"
+  },
+  {
+    "name": "Tate",
+    "source": "https://onepiece.fandom.com/wiki/Tate"
+  },
+  {
+    "name": "Tegata Ringana",
+    "source": "https://onepiece.fandom.com/wiki/Tegata_Ringana"
+  },
+  {
+    "name": "Tenjo-Sagari",
+    "source": "https://onepiece.fandom.com/wiki/Tenjo-Sagari"
+  },
+  {
+    "name": "Terry",
+    "source": "https://onepiece.fandom.com/wiki/Terry"
+  },
+  {
+    "name": "Terry Gilteo",
+    "source": "https://onepiece.fandom.com/wiki/Terry_Gilteo"
+  },
+  {
+    "name": "Thalassa Lucas",
+    "source": "https://onepiece.fandom.com/wiki/Thalassa_Lucas"
+  },
+  {
+    "name": "Thormann",
+    "source": "https://onepiece.fandom.com/wiki/Thormann"
+  },
+  {
+    "name": "Togare",
+    "source": "https://onepiece.fandom.com/wiki/Togare"
+  },
+  {
+    "name": "Tokijiro",
+    "source": "https://onepiece.fandom.com/wiki/Tokijiro"
+  },
+  {
+    "name": "Tokikake",
+    "source": "https://onepiece.fandom.com/wiki/Tokikake"
+  },
+  {
+    "name": "Tomatito",
+    "source": "https://onepiece.fandom.com/wiki/Tomatito"
+  },
+  {
+    "name": "Tomato Gang",
+    "source": "https://onepiece.fandom.com/wiki/Tomato_Gang"
+  },
+  {
+    "name": "Tomozo",
+    "source": "https://onepiece.fandom.com/wiki/Tomozo"
+  },
+  {
+    "name": "Tonjil",
+    "source": "https://onepiece.fandom.com/wiki/Tonjil"
+  },
+  {
+    "name": "Tonsfer",
+    "source": "https://onepiece.fandom.com/wiki/Tonsfer"
+  },
+  {
+    "name": "Topknot",
+    "source": "https://onepiece.fandom.com/wiki/Topknot"
+  },
+  {
+    "name": "Torasaburo",
+    "source": "https://onepiece.fandom.com/wiki/Torasaburo"
+  },
+  {
+    "name": "Tori",
+    "source": "https://onepiece.fandom.com/wiki/Tori"
+  },
+  {
+    "name": "Totts",
+    "source": "https://onepiece.fandom.com/wiki/Totts"
+  },
+  {
+    "name": "Toyama Tsujigiro",
+    "source": "https://onepiece.fandom.com/wiki/Toyama_Tsujigiro"
+  },
+  {
+    "name": "Trafalgar Lami",
+    "source": "https://onepiece.fandom.com/wiki/Trafalgar_Lami"
+  },
+  {
+    "name": "Tritobu",
+    "source": "https://onepiece.fandom.com/wiki/Tritobu"
+  },
+  {
+    "name": "Tsumonsieur Kamaya",
+    "source": "https://onepiece.fandom.com/wiki/Tsumonsieur_Kamaya"
+  },
+  {
+    "name": "Tsunokkov",
+    "source": "https://onepiece.fandom.com/wiki/Tsunokkov"
+  },
+  {
+    "name": "Tsurube",
+    "source": "https://onepiece.fandom.com/wiki/Tsurube"
+  },
+  {
+    "name": "Tsurue Monnosuke",
+    "source": "https://onepiece.fandom.com/wiki/Tsurue_Monnosuke"
+  },
+  {
+    "name": "Turco",
+    "source": "https://onepiece.fandom.com/wiki/Turco"
+  },
+  {
+    "name": "Ubau",
+    "source": "https://onepiece.fandom.com/wiki/Ubau"
+  },
+  {
+    "name": "Uhho",
+    "source": "https://onepiece.fandom.com/wiki/Uhho"
+  },
+  {
+    "name": "UK",
+    "source": "https://onepiece.fandom.com/wiki/UK"
+  },
+  {
+    "name": "Ukkari",
+    "source": "https://onepiece.fandom.com/wiki/Ukkari"
+  },
+  {
+    "name": "Ukon",
+    "source": "https://onepiece.fandom.com/wiki/Ukon"
+  },
+  {
+    "name": "Ultraking",
+    "source": "https://onepiece.fandom.com/wiki/Ultraking"
+  },
+  {
+    "name": "Underbite",
+    "source": "https://onepiece.fandom.com/wiki/Underbite"
+  },
+  {
+    "name": "Unforgivable Mask",
+    "source": "https://onepiece.fandom.com/wiki/Unforgivable_Mask"
+  },
+  {
+    "name": "Uni",
+    "source": "https://onepiece.fandom.com/wiki/Uni"
+  },
+  {
+    "name": "Unigaro",
+    "source": "https://onepiece.fandom.com/wiki/Unigaro"
+  },
+  {
+    "name": "Uraya Mashikatta",
+    "source": "https://onepiece.fandom.com/wiki/Uraya_Mashikatta"
+  },
+  {
+    "name": "Urban",
+    "source": "https://onepiece.fandom.com/wiki/Urban"
+  },
+  {
+    "name": "Urbain",
+    "source": "https://onepiece.fandom.com/wiki/Urbain"
+  },
+  {
+    "name": "Usagihebi",
+    "source": "https://onepiece.fandom.com/wiki/Usagihebi"
+  },
+  {
+    "name": "Usakkov",
+    "source": "https://onepiece.fandom.com/wiki/Usakkov"
+  },
+  {
+    "name": "Usunoro",
+    "source": "https://onepiece.fandom.com/wiki/Usunoro"
+  },
+  {
+    "name": "Uwattsura",
+    "source": "https://onepiece.fandom.com/wiki/Uwattsura"
+  },
+  {
+    "name": "Uzu",
+    "source": "https://onepiece.fandom.com/wiki/Uzu"
+  },
+  {
+    "name": "Uzuki Namida",
+    "source": "https://onepiece.fandom.com/wiki/Uzuki_Namida"
+  },
+  {
+    "name": "Uzuki Tempura",
+    "source": "https://onepiece.fandom.com/wiki/Uzuki_Tempura"
+  },
+  {
+    "name": "Vander Decken",
+    "source": "https://onepiece.fandom.com/wiki/Vander_Decken"
+  },
+  {
+    "name": "Victoria Shiruton Doruyanaika",
+    "source": "https://onepiece.fandom.com/wiki/Victoria_Shiruton_Doruyanaika"
+  },
+  {
+    "name": "Vincent",
+    "source": "https://onepiece.fandom.com/wiki/Vincent"
+  },
+  {
+    "name": "Vitan",
+    "source": "https://onepiece.fandom.com/wiki/Vitan"
+  },
+  {
+    "name": "Wakasa",
+    "source": "https://onepiece.fandom.com/wiki/Wakasa"
+  },
+  {
+    "name": "Wallace",
+    "source": "https://onepiece.fandom.com/wiki/Wallace"
+  },
+  {
+    "name": "Wallem",
+    "source": "https://onepiece.fandom.com/wiki/Wallem"
+  },
+  {
+    "name": "Wany",
+    "source": "https://onepiece.fandom.com/wiki/Wany"
+  },
+  {
+    "name": "Wanyudo",
+    "source": "https://onepiece.fandom.com/wiki/Wanyudo"
+  },
+  {
+    "name": "Warashi",
+    "source": "https://onepiece.fandom.com/wiki/Warashi"
+  },
+  {
+    "name": "Warrior God",
+    "source": "https://onepiece.fandom.com/wiki/Warrior_God"
+  },
+  {
+    "name": "Waruno Furishiro",
+    "source": "https://onepiece.fandom.com/wiki/Waruno_Furishiro"
+  },
+  {
+    "name": "Wellington",
+    "source": "https://onepiece.fandom.com/wiki/Wellington"
+  },
+  {
+    "name": "Wheel",
+    "source": "https://onepiece.fandom.com/wiki/Wheel"
+  },
+  {
+    "name": "Wolf (Elbaph)",
+    "source": "https://onepiece.fandom.com/wiki/Wolf_(Elbaph)"
+  },
+  {
+    "name": "Yamanba",
+    "source": "https://onepiece.fandom.com/wiki/Yamanba"
+  },
+  {
+    "name": "Yame",
+    "source": "https://onepiece.fandom.com/wiki/Yame"
+  },
+  {
+    "name": "Yamenahare",
+    "source": "https://onepiece.fandom.com/wiki/Yamenahare"
+  },
+  {
+    "name": "Yamon",
+    "source": "https://onepiece.fandom.com/wiki/Yamon"
+  },
+  {
+    "name": "Yatappe",
+    "source": "https://onepiece.fandom.com/wiki/Yatappe"
+  },
+  {
+    "name": "Yazaemon",
+    "source": "https://onepiece.fandom.com/wiki/Yazaemon"
+  },
+  {
+    "name": "Yokan",
+    "source": "https://onepiece.fandom.com/wiki/Yokan"
+  },
+  {
+    "name": "Yoshimoto",
+    "source": "https://onepiece.fandom.com/wiki/Yoshimoto"
+  },
+  {
+    "name": "Yotsubane",
+    "source": "https://onepiece.fandom.com/wiki/Yotsubane"
+  },
+  {
+    "name": "Yui",
+    "source": "https://onepiece.fandom.com/wiki/Yui"
+  },
+  {
+    "name": "Yuki",
+    "source": "https://onepiece.fandom.com/wiki/Yuki"
+  },
+  {
+    "name": "Yurikah",
+    "source": "https://onepiece.fandom.com/wiki/Yurikah"
+  },
+  {
+    "name": "Zabo",
+    "source": "https://onepiece.fandom.com/wiki/Zabo"
+  },
+  {
+    "name": "Zadie",
+    "source": "https://onepiece.fandom.com/wiki/Zadie"
+  },
+  {
+    "name": "Zangirimaru",
+    "source": "https://onepiece.fandom.com/wiki/Zangirimaru"
+  },
+  {
+    "name": "Zodia",
+    "source": "https://onepiece.fandom.com/wiki/Zodia"
+  },
+  {
+    "name": "Zotto",
+    "source": "https://onepiece.fandom.com/wiki/Zotto"
+  },
+  {
+    "name": "Zucca",
+    "source": "https://onepiece.fandom.com/wiki/Zucca"
+  },
+  {
+    "name": "Zururin",
+    "source": "https://onepiece.fandom.com/wiki/Zururin"
+  }
+]

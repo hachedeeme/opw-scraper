@@ -90,6 +90,67 @@ Reglas del formato:
 
 `data/characters.json` es la lista base (solo `name` y `link`).
 
+## Pack genérico
+
+`src/pack.py` convierte esa lista al formato que consume adb-guesser-app. No baja nada ni mueve imágenes: lee el JSON y escribe `data/pack.json`.
+
+```bash
+uv run python src/pack.py
+```
+
+`--input` y `--output` cambian las rutas. Por defecto lee `data/characters_with_images.json` y escribe `data/pack.json`.
+
+```json
+{
+  "id": "one-piece",
+  "title": "One Piece",
+  "prompt": "¿Quién es?",
+  "cards": [
+    {
+      "id": "3f9a1c2e",
+      "answer": "Monkey D. Luffy",
+      "images": [
+        "images/3f9a1c2e_pre_timeskip.webp",
+        "images/3f9a1c2e_post_timeskip.webp"
+      ],
+      "source": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
+    }
+  ]
+}
+```
+
+- `id` de cada carta es el mismo hash de 8 caracteres del nombre de archivo.
+- `images` lista solo las rutas locales que existen, en orden `manga`, `pre_timeskip`, `post_timeskip`. Siguen siendo relativas a `data/`.
+- Se omiten los personajes sin ninguna imagen local. El orden del resto es el de la lista de origen.
+- Si alguna ruta no está en disco, el script lo imprime y termina con error.
+- Los nombres de `blacklist.json` tampoco entran. El resumen dice cuántos sacó por eso.
+
+## Blacklist
+
+`blacklist.json`, en la raíz del scraper, lista las cartas que no van al pack. Está fuera de `data/` para poder commitearlo. Empieza vacío.
+
+```json
+[
+  "A O",
+  {
+    "name": "Monkey D. Luffy",
+    "source": "https://onepiece.fandom.com/wiki/Monkey_D._Luffy"
+  }
+]
+```
+
+El filtro compara el nombre tal como figura en la lista de la wiki. Una entrada puede ser el nombre solo, para anotarlo a mano, o un objeto con `name` y `source` cuando la marca el visor.
+
+Para marcarlas viendo la imagen y el nombre:
+
+```bash
+uv run python src/review.py
+```
+
+Abre `http://127.0.0.1:8765/`. Sacar (`s`) agrega la carta y pasa a la siguiente que sigue en juego. Deshacer (`u`) quita la última marca. Anterior (`←`) y siguiente (`→`) recorren las que no están marcadas. El lugar donde quedaste se guarda en `data/review_index`.
+
+`src/main.py` saca esos nombres al armar la lista inicial, antes de escribir `characters.json` y de bajar páginas. `src/pack.py` también los omite al escribir `data/pack.json`, así no hace falta scrapear de nuevo. Los webp que ya estaban en `data/images/` se quedan, para poder revertir una marca sin re-descargar.
+
 ## Números actuales
 
 | Dato | Valor |
