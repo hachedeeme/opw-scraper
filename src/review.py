@@ -1,3 +1,4 @@
+import argparse
 import json
 import threading
 import webbrowser
@@ -6,7 +7,7 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 from blacklist import add_entry, entry_name, load_entries, load_names, pop_entry
-from pack import CHARACTERS_JSON, DATA_DIR, to_pack
+from pack import CHARACTERS_JSON, DATA_DIR, PACKS, to_pack
 
 HOST = "127.0.0.1"
 PORT = 8765
@@ -221,10 +222,15 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main() -> None:
+  parser = argparse.ArgumentParser()
+  parser.add_argument("--type", choices=tuple(PACKS), default="manga")
+  args = parser.parse_args()
+
   if not CHARACTERS_JSON.is_file():
     raise SystemExit(f"No está {CHARACTERS_JSON}")
   characters = json.loads(CHARACTERS_JSON.read_text(encoding="utf-8"))
-  Handler.session = ReviewSession(to_pack(characters)["cards"])
+  cards = to_pack(characters, args.type)["cards"]
+  Handler.session = ReviewSession(cards)
   server = ThreadingHTTPServer((HOST, PORT), Handler)
   url = f"http://{HOST}:{PORT}/"
   print(f"Visor en {url}")
@@ -232,7 +238,7 @@ def main() -> None:
   try:
     server.serve_forever()
   except KeyboardInterrupt:
-    print("\nChau")
+    print("\nBye")
 
 
 if __name__ == "__main__":

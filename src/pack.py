@@ -5,46 +5,58 @@ from pathlib import Path
 
 from blacklist import load_names
 from image_files import character_id
+from images import SLOTS
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 CHARACTERS_JSON = DATA_DIR / "characters_with_images.json"
-PACK_JSON = DATA_DIR / "pack.json"
 
-IMAGE_KEYS = ("manga", "pre_timeskip", "post_timeskip")
+PACKS = {
+  "manga": {
+    "id": "one-piece-manga",
+    "title": "One Piece (manga)",
+    "output": DATA_DIR / "pack-manga.json",
+  },
+  "anime": {
+    "id": "one-piece-anime",
+    "title": "One Piece (anime)",
+    "output": DATA_DIR / "pack-anime.json",
+  },
+}
 
-PACK_ID = "one-piece"
-PACK_TITLE = "One Piece"
 PACK_PROMPT = "¿Quién es?"
 
 
-def card_images(local_images: dict | None) -> list[str]:
+def card_images(local_images: dict | None, type: str) -> list[str]:
   if not local_images:
     return []
-  return [path for key in IMAGE_KEYS if (path := local_images.get(key))]
+  slots = local_images.get(type) or {}
+  return [path for slot in SLOTS if (path := slots.get(slot))]
 
 
-def to_pack(characters: list[dict], excluded_names: set[str] | None = None) -> dict:
+def to_pack(
+  characters: list[dict],
+  type: str,
+  excluded_names: set[str] | None = None,
+) -> dict:
+  spec = PACKS[type]
   excluded = excluded_names or set()
   cards = []
   for character in characters:
-    images = card_images(character.get("local_images"))
-    if not images:
+    images = card_images(character.get("local_images"), type)
+    if not images or character["name"] in excluded:
       continue
     link = character["link"]
-    card_id = character_id(link)
-    if character["name"] in excluded:
-      continue
     cards.append(
       {
-        "id": card_id,
+        "id": character_id(link),
         "answer": character["name"],
         "images": images,
         "source": link,
       }
     )
   return {
-    "id": PACK_ID,
-    "title": PACK_TITLE,
+    "id": spec["id"],
+    "title": spec["title"],
     "prompt": PACK_PROMPT,
     "cards": cards,
   }
@@ -61,33 +73,37 @@ def missing_images(pack: dict, data_dir: Path) -> list[str]:
 
 def main() -> None:
   parser = argparse.ArgumentParser(
-    description="Convierte characters_with_images.json a un pack genérico."
+    description="Convierte characters_with_images.json a packs de manga y anime."
   )
   parser.add_argument("--input", type=Path, default=CHARACTERS_JSON)
-  parser.add_argument("--output", type=Path, default=PACK_JSON)
+  parser.add_argument("--manga-output", type=Path, default=PACKS["manga"]["output"])
+  parser.add_argument("--anime-output", type=Path, default=PACKS["anime"]["output"])
   args = parser.parse_args()
 
   characters = json.loads(args.input.read_text(encoding="utf-8"))
   excluded = load_names()
-  pack = to_pack(characters, excluded)
-  blacklisted = sum(
-    1
-    for character in characters
-    if card_images(character.get("local_images")) and character["name"] in excluded
-  )
-  omitted = len(characters) - len(pack["cards"]) - blacklisted
-
-  args.output.parent.mkdir(parents=True, exist_ok=True)
-  args.output.write_text(
-    json.dumps(pack, ensure_ascii=False, indent=2) + "\n",
-    encoding="utf-8",
-  )
-
-  missing = missing_images(pack, DATA_DIR)
-  print(f"Cartas escritas: {len(pack['cards'])} en {args.output.name}")
-  print(f"Personajes omitidos: {omitted}")
-  print(f"En blacklist: {blacklisted}")
-  print(f"Imágenes faltantes: {len(missing)} {missing}")
+  outputs = {"manga": args.manga_output, "anime": args.anime_output}
+  missing: list[str] = []
+  for type, output in outputs.items():
+    pack = to_pack(characters, type, excluded)
+    blacklisted = sum(
+      1
+      for character in characters
+      if card_images(character.get("local_images"), type)
+      and character["name"] in excluded
+    )
+    omitted = len(characters) - len(pack["cards"]) - blacklisted
+    output.parent.mkdir(parents=True, exist_ok=True)
+    output.write_text(
+      json.dumps(pack, ensure_ascii=False, indent=2) + "\n",
+      encoding="utf-8",
+    )
+    pack_missing = missing_images(pack, DATA_DIR)
+    missing += pack_missing
+    print(f"Cartas escritas: {len(pack['cards'])} en {output.name}")
+    print(f"Personajes omitidos: {omitted}")
+    print(f"En blacklist: {blacklisted}")
+    print(f"Imágenes faltantes: {len(pack_missing)} {pack_missing}")
   if missing:
     sys.exit(1)
 

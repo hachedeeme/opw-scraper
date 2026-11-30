@@ -9,7 +9,7 @@ from curl_cffi import requests
 from blacklist import load_names
 from fetch import Fetcher
 from image_files import download_images
-from images import parse_manga_images
+from images import TYPES, parse_images
 
 BASE_URL = "https://onepiece.fandom.com"
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -38,6 +38,12 @@ def parse_characters(html: str) -> list[dict[str, str]]:
     url = BASE_URL + link["href"]
     characters.setdefault(url, {"name": name, "link": url})
   return list(characters.values())
+
+
+def _lacks(images: dict | None, type: str) -> bool:
+  if not images:
+    return True
+  return not any(images[type].values())
 
 
 def page_cache_path(link: str) -> Path:
@@ -80,15 +86,16 @@ def main() -> None:
       failed.append(character["name"])
       continue
 
-    images = parse_manga_images(page)
+    images = parse_images(page)
     local_images = download_images(
       character["link"], images, image_fetcher, RAW_IMAGES_DIR, IMAGES_DIR
     )
     if images and local_images:
       failed_images += [
-        f"{character['name']}:{key}"
-        for key, url in images.items()
-        if url and not local_images[key]
+        f"{character['name']}:{type}:{slot}"
+        for type, slots in images.items()
+        for slot, url in slots.items()
+        if url and not local_images[type][slot]
       ]
     results.append({**character, "images": images, "local_images": local_images})
 
@@ -97,9 +104,10 @@ def main() -> None:
     encoding="utf-8",
   )
 
-  without_image = sum(1 for r in results if r["images"] is None)
   print(f"\nGuardados {len(results)} en {IMAGES_JSON.name}")
-  print(f"Sin imagen de manga: {without_image}")
+  for type in TYPES:
+    missing = sum(1 for result in results if _lacks(result["images"], type))
+    print(f"Sin imagen de {type}: {missing}")
   print(f"Páginas fallidas: {len(failed)} {failed}")
   print(f"Imágenes fallidas: {len(failed_images)} {failed_images}")
 
