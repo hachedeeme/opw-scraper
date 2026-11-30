@@ -12,10 +12,10 @@ from image_files import download_images
 from images import TYPES, parse_images
 
 BASE_URL = "https://onepiece.fandom.com"
-DATA_DIR = Path(__file__).resolve().parent.parent / "data"
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
 PAGES_DIR = DATA_DIR / "pages"
-CHARACTERS_HTML = DATA_DIR / "List_of_Canon_Characters.html"
-CHARACTERS_JSON = DATA_DIR / "characters.json"
+CHARACTERS_JSON = ROOT / "config" / "characters.json"
 IMAGES_JSON = DATA_DIR / "characters_with_images.json"
 RAW_IMAGES_DIR = DATA_DIR / "raw_images"
 IMAGES_DIR = DATA_DIR / "images"
@@ -56,18 +56,16 @@ def main() -> None:
   parser.add_argument("--limit", type=int, default=None)
   args = parser.parse_args()
 
+  if not CHARACTERS_JSON.is_file():
+    raise SystemExit(f"No está {CHARACTERS_JSON}")
+
   fetcher = Fetcher()
   image_fetcher = Fetcher(delay=(0.3, 0.8))
 
-  html = fetcher.get_html(f"{BASE_URL}/wiki/List_of_Canon_Characters", CHARACTERS_HTML)
-  characters = parse_characters(html)
+  characters = json.loads(CHARACTERS_JSON.read_text(encoding="utf-8"))
   excluded = load_names()
   blacklisted = [c for c in characters if c["name"] in excluded]
   characters = [c for c in characters if c["name"] not in excluded]
-  CHARACTERS_JSON.write_text(
-    json.dumps(characters, ensure_ascii=False, indent=2),
-    encoding="utf-8",
-  )
   print(f"{len(characters)} personajes en la lista")
   print(f"En blacklist: {len(blacklisted)}")
 

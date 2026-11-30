@@ -17,6 +17,9 @@ class Fetcher:
     self.delay = delay
     self.max_retries = max_retries
 
+  def download_html(self, url: str) -> str:
+    return self._download(url).text
+
   def get_html(self, url: str, cache: Path) -> str:
     if cache.exists():
       return cache.read_text(encoding="utf-8")

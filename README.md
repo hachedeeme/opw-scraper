@@ -4,7 +4,7 @@ Scraper de la wiki de One Piece (Fandom) que genera la base de datos para un jue
 
 ## Qué hace
 
-1. Baja la página `List of Canon Characters` y extrae nombre y link de cada personaje (sin repetidos).
+1. Lee `config/characters.json`, la lista de nombre y link.
 2. Baja la página de cada personaje y busca en el infobox las imágenes de manga y de anime.
 3. Descarga esas imágenes, las redimensiona y las comprime a WebP.
 4. Escribe `data/characters_with_images.json` con las rutas locales.
@@ -34,7 +34,7 @@ Desde la raíz del repo:
 # Prueba rápida con los primeros 20 personajes
 uv run python src/main.py --limit 20
 
-# Corrida completa (la primera vez tarda, ver "Tiempos")
+# Corrida completa (la primera vez tarda)
 uv run python src/main.py
 ```
 
@@ -49,6 +49,30 @@ Imágenes fallidas: 0 []
 ```
 
 Si hay páginas o imágenes fallidas, alcanza con volver a ejecutar el comando: solo se reintenta lo que falta.
+
+## La lista
+
+`config/characters.json` es la lista del juego. `src/main.py` la lee y no la modifica. Borrar `data/` no la toca.
+
+Los personajes que ya están ahí se bajan con `uv run python src/main.py`, sin correr el check.
+
+Para enterarse de altas en la tabla principal de la wiki:
+
+```bash
+uv run python src/check.py
+```
+
+Solo imprime. No agrega nadie automaticamente. Compara por `link` contra `config/characters.json` y `config/blacklist.json`, bajando la wiki de nuevo y sin usar la caché.
+
+Para agregar nuevos personajes hay que ponerlos en `config/characters.json`, con `name` y `link`. La corrida siguiente de `main.py` baja esa página y sus imágenes.
+
+```json
+{
+  "name": "Decalvan Brothers",
+  "link": "https://onepiece.fandom.com/wiki/Decalvan_Brothers"
+}
+```
+Un mismo link con otro nombre se informa y no pisa el nombre guardado.
 
 ### Estilo de código
 
@@ -104,8 +128,6 @@ Reglas del formato:
 - Si una imagen individual falla al descargar, su entrada en `local_images` queda en `null`, pero la URL sigue en `images`.
 - Los archivos van en `images/<tipo>/` y `raw_images/<tipo>/`. El nombre usa los primeros 8 caracteres del SHA-1 del link. Una pestaña sola es `<id>_manga.webp` o `<id>_anime.webp`. Pre y post llevan el tipo: `<id>_manga_pre_timeskip.webp`, `<id>_manga_post_timeskip.webp`, `<id>_anime_pre_timeskip.webp`, `<id>_anime_post_timeskip.webp`.
 
-`data/characters.json` es la lista base (solo `name` y `link`).
-
 ## Pack genérico
 
 `src/pack.py` convierte esa lista al formato que consume adb-guesser-app. No baja nada ni mueve imágenes: lee el JSON y escribe `data/pack-manga.json` y `data/pack-anime.json`.
@@ -140,11 +162,11 @@ uv run python src/pack.py
 - `images` lista solo las rutas locales que existen, en orden `single`, `pre_timeskip`, `post_timeskip`. Siguen siendo relativas a `data/`.
 - Se omite un personaje en el pack donde no tiene ninguna imagen local. El orden del resto es el de la lista de origen.
 - Si alguna ruta no está en disco, el script lo imprime y termina con error.
-- Los nombres de `blacklist.json` tampoco entran, en los dos packs. El resumen dice cuántos sacó por eso.
+- Los nombres de `config/blacklist.json` tampoco entran, en los dos packs. El resumen dice cuántos sacó por eso.
 
 ## Blacklist
 
-`blacklist.json`, en la raíz del scraper, lista las cartas que no van al pack. Está fuera de `data/` para poder commitearlo. Empieza vacío.
+`config/blacklist.json` lista las cartas que no van al pack. Está fuera de `data/` para poder commitearlo.
 
 ```json
 [
@@ -167,18 +189,18 @@ uv run python src/review.py --type anime
 
 Abre `http://127.0.0.1:8765/`. Sin `--type` revisa el pack de manga. Sacar (`s`) agrega la carta y pasa a la siguiente que sigue en juego. Deshacer (`u`) quita la última marca. Anterior (`←`) y siguiente (`→`) recorren las que no están marcadas. El lugar donde quedaste se guarda en `data/review_index`.
 
-`src/main.py` saca esos nombres al armar la lista inicial, antes de escribir `characters.json` y de bajar páginas. `src/pack.py` también los omite al escribir los dos packs, así no hace falta scrapear de nuevo. Los webp que ya estaban en `data/images/` se quedan, para poder revertir una marca sin re-descargar.
+`src/main.py` saltea esos nombres al bajar y no los saca de `config/characters.json`. `src/pack.py` también los omite al escribir los dos packs, así no hace falta scrapear de nuevo. Los webp que ya estaban en `data/images/` se quedan, para poder revertir una marca sin re-descargar.
 
 ## Números actuales
 
 | Dato | Valor |
 |---|---|
-| Personajes en la lista (sin repetidos) | 1547 |
-| En blacklist, fuera del JSON | 771 |
-| Guardados en `characters_with_images.json` | 776 |
-| Sin imagen de manga | 50 |
+| Personajes en `config/characters.json` | 774 |
+| Entradas en `config/blacklist.json` | 774 |
+| Guardados en `characters_with_images.json` | 774 |
+| Sin imagen de manga | 48 |
 | Sin imagen de anime | 79 |
 | Cartas en `pack-manga.json` | 726 |
-| Cartas en `pack-anime.json` | 697 |
-| Peso de `data/images/` (WebP) | 91 MB |
-| Peso de `data/raw_images/` (originales) | 279 MB |
+| Cartas en `pack-anime.json` | 695 |
+| Peso de `data/images/` (WebP) | 69 MB |
+| Peso de `data/raw_images/` (originales) | 238 MB |

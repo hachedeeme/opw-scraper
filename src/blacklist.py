@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-BLACKLIST_PATH = Path(__file__).resolve().parent.parent / "blacklist.json"
+BLACKLIST_PATH = Path(__file__).resolve().parent.parent / "config" / "blacklist.json"
 
 
 def load_entries(path: Path = BLACKLIST_PATH) -> list[str | dict]:
